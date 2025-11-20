@@ -1,0 +1,1783 @@
+Name,Ingredients,Diet,Course,Allergy,Description,Similar Taste,text_for_embedding
+Butter Chicken,"Chicken, Butter, Tomato, Cream, Spices",Non-Veg,Main Course,Dairy,"This dish is renowned for its rich, creamy tomato sauce infused with butter and spices, enveloping tender chicken pieces. The flavor profile is a perfect blend of tangy and sweet, with a velvety texture. It's similar to Chicken Tikka Masala in terms of its creamy sauce, but with a more pronounced buttery taste.","Chicken Tikka Masala, Creamy Tomato Pasta","Name: Butter Chicken
+Ingredients: Chicken, Butter, Tomato, Cream, Spices
+Description: This dish is renowned for its rich, creamy tomato sauce infused with butter and spices, enveloping tender chicken pieces. The flavor profile is a perfect blend of tangy and sweet, with a velvety texture. It's similar to Chicken Tikka Masala in terms of its creamy sauce, but with a more pronounced buttery taste.
+Diet: Non-Veg
+Allergy: Dairy
+Course: Main Course"
+Biryani,"Rice, Chicken/Mutton, Spices, Yogurt",Non-Veg,Main Course,Dairy (if yogurt),"Biryani is a mixed rice dish made with aromatic spices, basmati rice, and marinated meat or vegetables. The flavors are complex, with a mix of spices like cardamom, cinnamon, and cloves, creating a dish that is both aromatic and flavorful. It's similar to Middle Eastern Pilaf in terms of its aromatic spices.","Middle Eastern Pilaf, Jambalaya","Name: Biryani
+Ingredients: Rice, Chicken/Mutton, Spices, Yogurt
+Description: Biryani is a mixed rice dish made with aromatic spices, basmati rice, and marinated meat or vegetables. The flavors are complex, with a mix of spices like cardamom, cinnamon, and cloves, creating a dish that is both aromatic and flavorful. It's similar to Middle Eastern Pilaf in terms of its aromatic spices.
+Diet: Non-Veg
+Allergy: Dairy (if yogurt)
+Course: Main Course"
+Hyderabadi Haleem,"Mutton, Lentils, Ghee, Spices",Non-Veg,Main Course,"Dairy, Legumes","Haleem is a slow-cooked stew made with wheat, lentils, and meat (usually beef or mutton), originating from Hyderabad. It has a thick, comforting consistency and a rich flavor profile, often served during special occasions. It's similar to Beef Stew in terms of its hearty, comforting nature.","Beef Stew, Chili","Name: Hyderabadi Haleem
+Ingredients: Mutton, Lentils, Ghee, Spices
+Description: Haleem is a slow-cooked stew made with wheat, lentils, and meat (usually beef or mutton), originating from Hyderabad. It has a thick, comforting consistency and a rich flavor profile, often served during special occasions. It's similar to Beef Stew in terms of its hearty, comforting nature.
+Diet: Non-Veg
+Allergy: Dairy, Legumes
+Course: Main Course"
+Sushi,"Rice, Fish, Nori, Vinegar",Non-Veg,Snack,Fish,"Sushi is a Japanese dish made from vinegared rice and various toppings, often raw fish, rolled in seaweed. It offers a delicate balance of flavors and textures, with the vinegared rice complementing the freshness of the fish. It's similar to Ceviche in terms of its raw fish component.","Ceviche, Poke Bowl","Name: Sushi
+Ingredients: Rice, Fish, Nori, Vinegar
+Description: Sushi is a Japanese dish made from vinegared rice and various toppings, often raw fish, rolled in seaweed. It offers a delicate balance of flavors and textures, with the vinegared rice complementing the freshness of the fish. It's similar to Ceviche in terms of its raw fish component.
+Diet: Non-Veg
+Allergy: Fish
+Course: Snack"
+Shawarma,"Chicken, Pita, Garlic Sauce",Non-Veg,Snack,"Gluten, Dairy",Shawarma is a Middle Eastern street food made from thinly sliced meat (usually lamb or chicken) served in a pita with vegetables and tahini sauce. It offers a smoky flavor from the grill and a satisfying crunch from the vegetables. It's similar to Doner Kebab in terms of its grilled meat and wrap format.,"Doner Kebab, Gyro Wrap","Name: Shawarma
+Ingredients: Chicken, Pita, Garlic Sauce
+Description: Shawarma is a Middle Eastern street food made from thinly sliced meat (usually lamb or chicken) served in a pita with vegetables and tahini sauce. It offers a smoky flavor from the grill and a satisfying crunch from the vegetables. It's similar to Doner Kebab in terms of its grilled meat and wrap format.
+Diet: Non-Veg
+Allergy: Gluten, Dairy
+Course: Snack"
+Tandoori Chicken,"Chicken, Yogurt, Spices",Non-Veg,Starter,Dairy,"Tandoori Chicken is a North Indian dish made by marinating chicken in yogurt and spices, then cooking it in a tandoor oven. It has a smoky flavor and a tender texture, often served with naan or rice. It's similar to Greek Grilled Chicken in terms of its smoky, grilled flavor.","Greek Grilled Chicken, Shawarma","Name: Tandoori Chicken
+Ingredients: Chicken, Yogurt, Spices
+Description: Tandoori Chicken is a North Indian dish made by marinating chicken in yogurt and spices, then cooking it in a tandoor oven. It has a smoky flavor and a tender texture, often served with naan or rice. It's similar to Greek Grilled Chicken in terms of its smoky, grilled flavor.
+Diet: Non-Veg
+Allergy: Dairy
+Course: Starter"
+Kathi Roll,"Wheat Roti, Chicken/Paneer, Spices",Non-Veg,Snack,"Gluten, Dairy","Kathi Roll is a popular street food from Kolkata, consisting of a paratha wrapped around spiced meat or vegetables. It offers a mix of flavors and textures, with the crispy paratha complementing the savory filling. It's similar to Shawarma in terms of its wrap format and grilled meat.","Shawarma, Falafel Wrap","Name: Kathi Roll
+Ingredients: Wheat Roti, Chicken/Paneer, Spices
+Description: Kathi Roll is a popular street food from Kolkata, consisting of a paratha wrapped around spiced meat or vegetables. It offers a mix of flavors and textures, with the crispy paratha complementing the savory filling. It's similar to Shawarma in terms of its wrap format and grilled meat.
+Diet: Non-Veg
+Allergy: Gluten, Dairy
+Course: Snack"
+Fish Curry,"Fish, Coconut, Spices",Non-Veg,Main Course,Fish,"Fish Curry varies across India, but it typically involves fish cooked in a spicy sauce made with coconut milk, tamarind, or tomatoes. The flavor is often tangy and slightly spicy, with a rich texture from the coconut milk. It's similar to Thai Fish Curry in terms of its coconut-based sauce.","Thai Fish Curry, Seafood Paella","Name: Fish Curry
+Ingredients: Fish, Coconut, Spices
+Description: Fish Curry varies across India, but it typically involves fish cooked in a spicy sauce made with coconut milk, tamarind, or tomatoes. The flavor is often tangy and slightly spicy, with a rich texture from the coconut milk. It's similar to Thai Fish Curry in terms of its coconut-based sauce.
+Diet: Non-Veg
+Allergy: Fish
+Course: Main Course"
+Chicken Manchurian,"Chicken, Soy Sauce, Ginger-Garlic",Non-Veg,Snack,Soy,"Chicken Manchurian is an Indo-Chinese dish made with deep-fried chicken pieces cooked in a spicy sauce with vegetables. It has a crispy exterior and a savory, slightly sweet flavor. It's similar to General Tso's Chicken in terms of its crispy exterior and spicy sauce.","General Tso's Chicken, Sweet and Sour Pork","Name: Chicken Manchurian
+Ingredients: Chicken, Soy Sauce, Ginger-Garlic
+Description: Chicken Manchurian is an Indo-Chinese dish made with deep-fried chicken pieces cooked in a spicy sauce with vegetables. It has a crispy exterior and a savory, slightly sweet flavor. It's similar to General Tso's Chicken in terms of its crispy exterior and spicy sauce.
+Diet: Non-Veg
+Allergy: Soy
+Course: Snack"
+Kori Rotti,"Chicken, Coconut, Spices, Rice Roti",Non-Veg,Main Course,,"Kori Rotti is a traditional Mangalorean dish consisting of a dry fish curry served with a crispy, thin flatbread called rotti. The combination offers a mix of textures and flavors, with the crispy rotti complementing the spicy fish curry. It's similar to Tacos with Fish in terms of its combination of crispy base and savory filling.","Tacos with Fish, Fish and Chips","Name: Kori Rotti
+Ingredients: Chicken, Coconut, Spices, Rice Roti
+Description: Kori Rotti is a traditional Mangalorean dish consisting of a dry fish curry served with a crispy, thin flatbread called rotti. The combination offers a mix of textures and flavors, with the crispy rotti complementing the spicy fish curry. It's similar to Tacos with Fish in terms of its combination of crispy base and savory filling.
+Diet: Non-Veg
+Allergy: nan
+Course: Main Course"
+Champaran Mutton,"Mutton, Mustard Oil, Garlic, Whole Spices",Non-Veg,Main Course,,"Champaran Mutton is a dish from Bihar, made with slow-cooked mutton in a rich, spicy sauce. It has a hearty, comforting flavor with a tender texture. It's similar to Beef Stew in terms of its slow-cooked nature.","Beef Stew, Rogan Josh","Name: Champaran Mutton
+Ingredients: Mutton, Mustard Oil, Garlic, Whole Spices
+Description: Champaran Mutton is a dish from Bihar, made with slow-cooked mutton in a rich, spicy sauce. It has a hearty, comforting flavor with a tender texture. It's similar to Beef Stew in terms of its slow-cooked nature.
+Diet: Non-Veg
+Allergy: nan
+Course: Main Course"
+Goan Prawn Balchao,"Prawns, Vinegar, Spices",Non-Veg,Main Course,Shellfish,"Goan Prawn Balchao is a spicy curry made with prawns, vinegar, and a variety of spices. It has a tangy and slightly sweet flavor, with a rich texture from the prawns. It's similar to Thai Shrimp Curry in terms of its spicy and sour flavors.","Thai Shrimp Curry, Seafood Paella","Name: Goan Prawn Balchao
+Ingredients: Prawns, Vinegar, Spices
+Description: Goan Prawn Balchao is a spicy curry made with prawns, vinegar, and a variety of spices. It has a tangy and slightly sweet flavor, with a rich texture from the prawns. It's similar to Thai Shrimp Curry in terms of its spicy and sour flavors.
+Diet: Non-Veg
+Allergy: Shellfish
+Course: Main Course"
+Mizo Bai,"Pork, Vegetables, Bamboo Shoot",Non-Veg,Main Course,,"Mizo Bai is a traditional Mizoram dish made with steamed rice and herbs, often served with a side of chutney or dal. It's light and flavorful, with a mix of herbal flavors. It's similar to Steamed Rice in terms of its simple, comforting nature.","Steamed Rice, Japanese Rice Bowl","Name: Mizo Bai
+Ingredients: Pork, Vegetables, Bamboo Shoot
+Description: Mizo Bai is a traditional Mizoram dish made with steamed rice and herbs, often served with a side of chutney or dal. It's light and flavorful, with a mix of herbal flavors. It's similar to Steamed Rice in terms of its simple, comforting nature.
+Diet: Non-Veg
+Allergy: nan
+Course: Main Course"
+Tungtap,"Fermented Fish, Chilies, Herbs",Non-Veg,Side Dish,Fish,"Tungtap is a traditional Manipuri dish made with fermented fish and herbs, often served with a side of rice. It has a strong, pungent flavor with a mix of sour and spicy notes. It's similar to Kimchi in terms of its fermented flavor.","Kimchi, Fermented Fish Sauce","Name: Tungtap
+Ingredients: Fermented Fish, Chilies, Herbs
+Description: Tungtap is a traditional Manipuri dish made with fermented fish and herbs, often served with a side of rice. It has a strong, pungent flavor with a mix of sour and spicy notes. It's similar to Kimchi in terms of its fermented flavor.
+Diet: Non-Veg
+Allergy: Fish
+Course: Side Dish"
+Kharzi,"Yak Meat, Barley, Spices",Non-Veg,Main Course,,"Kharzi is a traditional dish from the Northeast, made with fermented soybeans and herbs. It has a strong, earthy flavor with a mix of sour and spicy notes. It's similar to Miso Soup in terms of its fermented soybean base.","Miso Soup, Tempeh","Name: Kharzi
+Ingredients: Yak Meat, Barley, Spices
+Description: Kharzi is a traditional dish from the Northeast, made with fermented soybeans and herbs. It has a strong, earthy flavor with a mix of sour and spicy notes. It's similar to Miso Soup in terms of its fermented soybean base.
+Diet: Non-Veg
+Allergy: nan
+Course: Main Course"
+Parotta with Salna,"Maida Flour, Chicken, Spices",Non-Veg,Main Course,Gluten,"Parotta with Salna is a South Indian dish consisting of a layered flatbread served with a spicy curry made from meat or vegetables. The combination offers a mix of textures and flavors, with the crispy parotta complementing the savory curry. It's similar to Tacos with Meat in terms of its combination of crispy base and savory filling.","Tacos with Meat, Shawarma","Name: Parotta with Salna
+Ingredients: Maida Flour, Chicken, Spices
+Description: Parotta with Salna is a South Indian dish consisting of a layered flatbread served with a spicy curry made from meat or vegetables. The combination offers a mix of textures and flavors, with the crispy parotta complementing the savory curry. It's similar to Tacos with Meat in terms of its combination of crispy base and savory filling.
+Diet: Non-Veg
+Allergy: Gluten
+Course: Main Course"
+Thenthuk,"Hand-Pulled Noodles, Meat, Broth",Non-Veg,Main Course,Gluten,"Thenthuk is a traditional Tibetan noodle soup made with hand-pulled noodles and vegetables. It's comforting and flavorful, with a mix of textures from the noodles and vegetables",Noodles with the soup,"Name: Thenthuk
+Ingredients: Hand-Pulled Noodles, Meat, Broth
+Description: Thenthuk is a traditional Tibetan noodle soup made with hand-pulled noodles and vegetables. It's comforting and flavorful, with a mix of textures from the noodles and vegetables
+Diet: Non-Veg
+Allergy: Gluten
+Course: Main Course"
+Hunan Chicken,"Chicken, Soy Sauce, Bell Peppers",Non-Veg,Main Course,"Soy, Gluten","Hunan Chicken is a spicy Chinese dish known for its bold and smoky flavors, often featuring marinated chicken stir-fried with vegetables like broccoli and bell peppers in a savory sauce. The flavor profile includes a mix of spicy chili bean paste, soy sauce, and a tangy note from vinegar. It's similar to Szechuan Chicken in terms of its spicy nature but lacks the numbing sensation.","Szechuan Chicken, General Tso's Chicken","Name: Hunan Chicken
+Ingredients: Chicken, Soy Sauce, Bell Peppers
+Description: Hunan Chicken is a spicy Chinese dish known for its bold and smoky flavors, often featuring marinated chicken stir-fried with vegetables like broccoli and bell peppers in a savory sauce. The flavor profile includes a mix of spicy chili bean paste, soy sauce, and a tangy note from vinegar. It's similar to Szechuan Chicken in terms of its spicy nature but lacks the numbing sensation.
+Diet: Non-Veg
+Allergy: Soy, Gluten
+Course: Main Course"
+Peri Peri Chicken,"Chicken, Chili, Garlic, Lemon",Non-Veg,Main Course,,"Peri Peri Chicken is a spicy dish originating from Africa, made by marinating chicken in a mixture of chili peppers, garlic, and herbs, then grilling it. The flavor is bold and spicy, with a smoky note from the grill. It's similar to Jerk Chicken in terms of its spicy marinade.","Jerk Chicken, Korean BBQ Chicken","Name: Peri Peri Chicken
+Ingredients: Chicken, Chili, Garlic, Lemon
+Description: Peri Peri Chicken is a spicy dish originating from Africa, made by marinating chicken in a mixture of chili peppers, garlic, and herbs, then grilling it. The flavor is bold and spicy, with a smoky note from the grill. It's similar to Jerk Chicken in terms of its spicy marinade.
+Diet: Non-Veg
+Allergy: nan
+Course: Main Course"
+Bebinca,"Coconut Milk, Flour, Sugar, Eggs",Non-Veg,Dessert,"Gluten, Eggs","Bebinca is a traditional Goan dessert made from layers of coconut milk and egg custard. It's creamy and rich, with a delicate texture and a sweet, slightly nutty flavor. It's similar to Creme Brûlée in terms of its creamy texture but with a more layered format.","Creme Brûlée, Trifle","Name: Bebinca
+Ingredients: Coconut Milk, Flour, Sugar, Eggs
+Description: Bebinca is a traditional Goan dessert made from layers of coconut milk and egg custard. It's creamy and rich, with a delicate texture and a sweet, slightly nutty flavor. It's similar to Creme Brûlée in terms of its creamy texture but with a more layered format.
+Diet: Non-Veg
+Allergy: Gluten, Eggs
+Course: Dessert"
+Chettinad Chicken,"Chicken, Spices, Curry Leaves, Coconut",Non-Veg,Main Course,,Chettinad Chicken is a South Indian dish made with marinated chicken cooked in a spicy tomato-based sauce with a variety of spices. It has a bold and aromatic flavor with a mix of spices like cumin and coriander. It's similar to Chicken Tikka Masala in terms of its rich sauce but with a more intense spice profile.,"Chicken Tikka Masala, Butter Chicken","Name: Chettinad Chicken
+Ingredients: Chicken, Spices, Curry Leaves, Coconut
+Description: Chettinad Chicken is a South Indian dish made with marinated chicken cooked in a spicy tomato-based sauce with a variety of spices. It has a bold and aromatic flavor with a mix of spices like cumin and coriander. It's similar to Chicken Tikka Masala in terms of its rich sauce but with a more intense spice profile.
+Diet: Non-Veg
+Allergy: nan
+Course: Main Course"
+Khasi Curry,"Pork, Mustard Greens, Spices",Non-Veg,Main Course,,"Khasi Curry is a traditional dish from Meghalaya, made with a mix of spices and herbs, often served with rice. It has a bold and aromatic flavor with a mix of spices like cumin and coriander. It's similar to Chettinad Chicken in terms of its intense spice profile.","Chettinad Chicken, Chicken Tikka Masala","Name: Khasi Curry
+Ingredients: Pork, Mustard Greens, Spices
+Description: Khasi Curry is a traditional dish from Meghalaya, made with a mix of spices and herbs, often served with rice. It has a bold and aromatic flavor with a mix of spices like cumin and coriander. It's similar to Chettinad Chicken in terms of its intense spice profile.
+Diet: Non-Veg
+Allergy: nan
+Course: Main Course"
+Masor Tenga,"Fish, Tomatoes, Mustard, Spices",Non-Veg,Main Course,Fish,"Masor Tenga is a traditional Assamese fish curry made with a sour and slightly spicy sauce, often served with rice. It has a tangy and refreshing flavor, with a mix of textures from the soft fish and crunchy herbs. It's similar to Thai Fish Curry in terms of its sour and spicy flavors.","Thai Fish Curry, Seafood Paella","Name: Masor Tenga
+Ingredients: Fish, Tomatoes, Mustard, Spices
+Description: Masor Tenga is a traditional Assamese fish curry made with a sour and slightly spicy sauce, often served with rice. It has a tangy and refreshing flavor, with a mix of textures from the soft fish and crunchy herbs. It's similar to Thai Fish Curry in terms of its sour and spicy flavors.
+Diet: Non-Veg
+Allergy: Fish
+Course: Main Course"
+Chicken Chettinad,"Chicken, Black Pepper, Curry Leaves",Non-Veg,Main Course,,Chicken Chettinad is a South Indian dish made with marinated chicken cooked in a spicy tomato-based sauce with a variety of spices. It has a bold and aromatic flavor with a mix of spices like cumin and coriander. It's similar to Butter Chicken in terms of its rich sauce but with a more intense spice profile.,"Butter Chicken, Chicken Tikka Masala","Name: Chicken Chettinad
+Ingredients: Chicken, Black Pepper, Curry Leaves
+Description: Chicken Chettinad is a South Indian dish made with marinated chicken cooked in a spicy tomato-based sauce with a variety of spices. It has a bold and aromatic flavor with a mix of spices like cumin and coriander. It's similar to Butter Chicken in terms of its rich sauce but with a more intense spice profile.
+Diet: Non-Veg
+Allergy: nan
+Course: Main Course"
+Chingri Malai Curry,"Prawns, Coconut Milk, Spices",Non-Veg,Main Course,Shellfish,"Chingri Malai Curry is a traditional Bengali dish made with prawns cooked in a creamy coconut milk sauce. It's rich and indulgent, with a smooth texture and a sweet, slightly spicy flavor. It's similar to Thai Coconut Soup in terms of its coconut-based sauce.","Thai Coconut Soup, Seafood Paella","Name: Chingri Malai Curry
+Ingredients: Prawns, Coconut Milk, Spices
+Description: Chingri Malai Curry is a traditional Bengali dish made with prawns cooked in a creamy coconut milk sauce. It's rich and indulgent, with a smooth texture and a sweet, slightly spicy flavor. It's similar to Thai Coconut Soup in terms of its coconut-based sauce.
+Diet: Non-Veg
+Allergy: Shellfish
+Course: Main Course"
+Laal Maas,"Mutton, Red Chilies, Spices",Non-Veg,Main Course,,"Laal Maas is a traditional Rajasthani dish made with lamb cooked in a spicy sauce with a variety of spices. It has a bold and aromatic flavor with a mix of spices like cumin and coriander. It's similar to Beef Stew in terms of its hearty, comforting nature.","Beef Stew, Rogan Josh","Name: Laal Maas
+Ingredients: Mutton, Red Chilies, Spices
+Description: Laal Maas is a traditional Rajasthani dish made with lamb cooked in a spicy sauce with a variety of spices. It has a bold and aromatic flavor with a mix of spices like cumin and coriander. It's similar to Beef Stew in terms of its hearty, comforting nature.
+Diet: Non-Veg
+Allergy: nan
+Course: Main Course"
+Nethili Fry,"Anchovies, Spices, Coconut Oil",Non-Veg,Snack,Fish,"Nethili Fry is a traditional South Indian dish made with fried anchovies seasoned with spices and herbs. It's crispy on the outside and soft inside, with a salty and slightly spicy flavor. It's similar to Fish and Chips in terms of its fried format but with a more delicate fish flavor.","Fish and Chips, Calamari","Name: Nethili Fry
+Ingredients: Anchovies, Spices, Coconut Oil
+Description: Nethili Fry is a traditional South Indian dish made with fried anchovies seasoned with spices and herbs. It's crispy on the outside and soft inside, with a salty and slightly spicy flavor. It's similar to Fish and Chips in terms of its fried format but with a more delicate fish flavor.
+Diet: Non-Veg
+Allergy: Fish
+Course: Snack"
+Keema Methi,"Minced Meat, Fenugreek Leaves, Spices",Non-Veg,Main Course,,Keema Methi is a North Indian dish made with minced meat cooked with fenugreek leaves and spices. It has a bold and aromatic flavor with a mix of spices like cumin and coriander. It's similar to Shepherd's Pie in terms of its minced meat base but with a more intense spice profile.,"Shepherd's Pie, Chili Con Carne","Name: Keema Methi
+Ingredients: Minced Meat, Fenugreek Leaves, Spices
+Description: Keema Methi is a North Indian dish made with minced meat cooked with fenugreek leaves and spices. It has a bold and aromatic flavor with a mix of spices like cumin and coriander. It's similar to Shepherd's Pie in terms of its minced meat base but with a more intense spice profile.
+Diet: Non-Veg
+Allergy: nan
+Course: Main Course"
+Shorshe Ilish,"Hilsa Fish, Mustard, Spices",Non-Veg,Main Course,Fish,"Shorshe Ilish is a traditional Bengali dish made with mustard paste and fish, often served with rice. It has a bold and aromatic flavor with a mix of spices like mustard and cumin. It's similar to Thai Fish Curry in terms of its bold, spicy flavors.","Thai Fish Curry, Seafood Paella","Name: Shorshe Ilish
+Ingredients: Hilsa Fish, Mustard, Spices
+Description: Shorshe Ilish is a traditional Bengali dish made with mustard paste and fish, often served with rice. It has a bold and aromatic flavor with a mix of spices like mustard and cumin. It's similar to Thai Fish Curry in terms of its bold, spicy flavors.
+Diet: Non-Veg
+Allergy: Fish
+Course: Main Course"
+Farcha,"Chicken, Spices, Yogurt",Non-Veg,Snack,Dairy,"Farcha is a traditional Parsi dish made by deep-frying marinated chicken or fish, often served as a snack. It's crispy on the outside and tender inside, with a mix of spices like cumin and coriander. It's similar to Fried Chicken in terms of its crispy exterior but with a more delicate flavor.","Fried Chicken, Fish and Chips","Name: Farcha
+Ingredients: Chicken, Spices, Yogurt
+Description: Farcha is a traditional Parsi dish made by deep-frying marinated chicken or fish, often served as a snack. It's crispy on the outside and tender inside, with a mix of spices like cumin and coriander. It's similar to Fried Chicken in terms of its crispy exterior but with a more delicate flavor.
+Diet: Non-Veg
+Allergy: Dairy
+Course: Snack"
+Laal Murg,"Chicken, Red Chilies, Yogurt, Spices",Non-Veg,Main Course,Dairy,Laal Murg is a spicy North Indian dish made with marinated chicken cooked in a fiery red sauce. It has a bold and aromatic flavor with a mix of spices like cumin and coriander. It's similar to Chicken Tikka Masala in terms of its rich sauce but with a more intense heat.,"Chicken Tikka Masala, Vindaloo","Name: Laal Murg
+Ingredients: Chicken, Red Chilies, Yogurt, Spices
+Description: Laal Murg is a spicy North Indian dish made with marinated chicken cooked in a fiery red sauce. It has a bold and aromatic flavor with a mix of spices like cumin and coriander. It's similar to Chicken Tikka Masala in terms of its rich sauce but with a more intense heat.
+Diet: Non-Veg
+Allergy: Dairy
+Course: Main Course"
+Macher Jhol,"Fish, Mustard Oil, Spices, Vegetables",Non-Veg,Main Course,Fish,"Macher Jhol is a traditional Bengali fish curry made with a mix of spices and herbs, often served with rice. It has a bold and aromatic flavor with a mix of spices like cumin and coriander. It's similar to Thai Fish Curry in terms of its bold, spicy flavors.","Thai Fish Curry, Seafood Paella","Name: Macher Jhol
+Ingredients: Fish, Mustard Oil, Spices, Vegetables
+Description: Macher Jhol is a traditional Bengali fish curry made with a mix of spices and herbs, often served with rice. It has a bold and aromatic flavor with a mix of spices like cumin and coriander. It's similar to Thai Fish Curry in terms of its bold, spicy flavors.
+Diet: Non-Veg
+Allergy: Fish
+Course: Main Course"
+Rogan Josh,"Mutton, Yogurt, Spices",Non-Veg,Main Course,Dairy,"Rogan Josh is a traditional Kashmiri dish made with lamb cooked in a spicy sauce with a variety of spices. It has a bold and aromatic flavor with a mix of spices like cumin and coriander. It's similar to Beef Stew in terms of its hearty, comforting nature.","Beef Stew, Laal Maas","Name: Rogan Josh
+Ingredients: Mutton, Yogurt, Spices
+Description: Rogan Josh is a traditional Kashmiri dish made with lamb cooked in a spicy sauce with a variety of spices. It has a bold and aromatic flavor with a mix of spices like cumin and coriander. It's similar to Beef Stew in terms of its hearty, comforting nature.
+Diet: Non-Veg
+Allergy: Dairy
+Course: Main Course"
+Tandoori Fish,"Fish, Yogurt, Spices",Non-Veg,Snack,Dairy,"Tandoori Fish is a North Indian dish made by marinating fish in yogurt and spices, then grilling it in a tandoor oven. It has a smoky flavor and a tender texture, often served with naan or rice. It's similar to Grilled Salmon in terms of its smoky, grilled flavor.","Grilled Salmon, Fish and Chips","Name: Tandoori Fish
+Ingredients: Fish, Yogurt, Spices
+Description: Tandoori Fish is a North Indian dish made by marinating fish in yogurt and spices, then grilling it in a tandoor oven. It has a smoky flavor and a tender texture, often served with naan or rice. It's similar to Grilled Salmon in terms of its smoky, grilled flavor.
+Diet: Non-Veg
+Allergy: Dairy
+Course: Snack"
+Doi Maach,"Fish, Yogurt, Mustard, Spices",Non-Veg,Main Course,"Fish, Dairy","Doi Maach is a traditional Bengali dish made with fish cooked in a yogurt-based sauce with a variety of spices. It has a creamy and slightly tangy flavor, with a mix of textures from the soft fish and smooth sauce. It's similar to Fish Curry in terms of its fish base but with a more delicate flavor.","Fish Curry, Seafood Paella","Name: Doi Maach
+Ingredients: Fish, Yogurt, Mustard, Spices
+Description: Doi Maach is a traditional Bengali dish made with fish cooked in a yogurt-based sauce with a variety of spices. It has a creamy and slightly tangy flavor, with a mix of textures from the soft fish and smooth sauce. It's similar to Fish Curry in terms of its fish base but with a more delicate flavor.
+Diet: Non-Veg
+Allergy: Fish, Dairy
+Course: Main Course"
+Fish Moilee,"Fish, Coconut Milk, Spices, Curry Leaves",Non-Veg,Main Course,Fish,Fish Moilee is a traditional South Indian dish made with fish cooked in a coconut milk sauce with a variety of spices. It has a rich and indulgent flavor with a mix of textures from the soft fish and smooth sauce. It's similar to Thai Coconut Soup in terms of its coconut-based sauce.,"Thai Coconut Soup, Seafood Paella","Name: Fish Moilee
+Ingredients: Fish, Coconut Milk, Spices, Curry Leaves
+Description: Fish Moilee is a traditional South Indian dish made with fish cooked in a coconut milk sauce with a variety of spices. It has a rich and indulgent flavor with a mix of textures from the soft fish and smooth sauce. It's similar to Thai Coconut Soup in terms of its coconut-based sauce.
+Diet: Non-Veg
+Allergy: Fish
+Course: Main Course"
+Khichra,"Rice, Meat, Lentils, Spices",Non-Veg,Main Course,"Gluten, Legumes","Khichra is a traditional Indian dish made from a mixture of rice and lentils, often cooked with spices and herbs. It's comforting and easy to digest, with a mix of textures from the soft rice and lentils. It's similar to Khichdi in terms of its mixed rice format but with a more rustic flavor.","Khichdi, Porridge","Name: Khichra
+Ingredients: Rice, Meat, Lentils, Spices
+Description: Khichra is a traditional Indian dish made from a mixture of rice and lentils, often cooked with spices and herbs. It's comforting and easy to digest, with a mix of textures from the soft rice and lentils. It's similar to Khichdi in terms of its mixed rice format but with a more rustic flavor.
+Diet: Non-Veg
+Allergy: Gluten, Legumes
+Course: Main Course"
+Chingri Bhorta,"Prawns, Mustard Oil, Onion, Green Chilies",Non-Veg,Snack,Shellfish,"Chingri Bhorta is a traditional Bengali dish made with a mixture of prawns and spices, often served with rice. It has a bold and aromatic flavor with a mix of spices like mustard and cumin. It's similar to Thai Shrimp Salad in terms of its bold, spicy flavors.","Thai Shrimp Salad, Seafood Paella","Name: Chingri Bhorta
+Ingredients: Prawns, Mustard Oil, Onion, Green Chilies
+Description: Chingri Bhorta is a traditional Bengali dish made with a mixture of prawns and spices, often served with rice. It has a bold and aromatic flavor with a mix of spices like mustard and cumin. It's similar to Thai Shrimp Salad in terms of its bold, spicy flavors.
+Diet: Non-Veg
+Allergy: Shellfish
+Course: Snack"
+Shahi Haleem,"Wheat, Mutton, Lentils, Spices, Ghee",Non-Veg,Main Course,"Gluten, Dairy","Shahi Haleem is a rich and aromatic stew made with meat, wheat, rice, whole pulses, and ghee. It has a thick, comforting consistency and a rich flavor profile, often served during special occasions. It's similar to Hyderabadi Haleem in terms of its slow-cooked nature but with a more regal twist.","Hyderabadi Haleem, Beef Stew","Name: Shahi Haleem
+Ingredients: Wheat, Mutton, Lentils, Spices, Ghee
+Description: Shahi Haleem is a rich and aromatic stew made with meat, wheat, rice, whole pulses, and ghee. It has a thick, comforting consistency and a rich flavor profile, often served during special occasions. It's similar to Hyderabadi Haleem in terms of its slow-cooked nature but with a more regal twist.
+Diet: Non-Veg
+Allergy: Gluten, Dairy
+Course: Main Course"
+Patiala Shahi Kebab,"Minced Meat, Yogurt, Spices",Non-Veg,Snack,Dairy,"Patiala Shahi Kebab is a traditional Punjabi dish made with marinated meat (usually lamb or chicken) cooked in a rich and creamy sauce with spices. It has a bold and aromatic flavor with a mix of spices like cumin and coriander. It's similar to Tandoori Chicken in terms of its smoky, grilled flavor but with a more indulgent sauce.","Tandoori Chicken, Chicken Tikka Masala","Name: Patiala Shahi Kebab
+Ingredients: Minced Meat, Yogurt, Spices
+Description: Patiala Shahi Kebab is a traditional Punjabi dish made with marinated meat (usually lamb or chicken) cooked in a rich and creamy sauce with spices. It has a bold and aromatic flavor with a mix of spices like cumin and coriander. It's similar to Tandoori Chicken in terms of its smoky, grilled flavor but with a more indulgent sauce.
+Diet: Non-Veg
+Allergy: Dairy
+Course: Snack"
+Kakori Kebab,"Minced Lamb, Spices, Cream",Non-Veg,Snack,Dairy,"Kakori Kebab is a traditional Lucknowi dish made with finely minced lamb cooked on skewers with a mix of spices and herbs. It's tender and flavorful, with a smoky note from the grill. It's similar to Shawarma in terms of its grilled meat format but with a more delicate texture.","Shawarma, Gyro Wrap","Name: Kakori Kebab
+Ingredients: Minced Lamb, Spices, Cream
+Description: Kakori Kebab is a traditional Lucknowi dish made with finely minced lamb cooked on skewers with a mix of spices and herbs. It's tender and flavorful, with a smoky note from the grill. It's similar to Shawarma in terms of its grilled meat format but with a more delicate texture.
+Diet: Non-Veg
+Allergy: Dairy
+Course: Snack"
+Banjari Gosht,"Mutton, Spices, Yogurt, Fenugreek",Non-Veg,Main Course,Dairy,"Banjari Gosht is a traditional Rajasthani dish made with lamb cooked in a spicy sauce with a variety of spices. It has a bold and aromatic flavor with a mix of spices like cumin and coriander. It's similar to Laal Maas in terms of its spicy, savory flavor.","Laal Maas, Rogan Josh","Name: Banjari Gosht
+Ingredients: Mutton, Spices, Yogurt, Fenugreek
+Description: Banjari Gosht is a traditional Rajasthani dish made with lamb cooked in a spicy sauce with a variety of spices. It has a bold and aromatic flavor with a mix of spices like cumin and coriander. It's similar to Laal Maas in terms of its spicy, savory flavor.
+Diet: Non-Veg
+Allergy: Dairy
+Course: Main Course"
+Prawn Malai Curry,"Prawns, Coconut Milk, Spices",Non-Veg,Main Course,"Shellfish, Dairy","Prawn Malai Curry is a traditional Bengali dish made with prawns cooked in a creamy coconut milk sauce with a variety of spices. It's rich and indulgent, with a smooth texture and a sweet, slightly spicy flavor. It's similar to Thai Coconut Soup in terms of its coconut-based sauce.","Thai Coconut Soup, Seafood Paella","Name: Prawn Malai Curry
+Ingredients: Prawns, Coconut Milk, Spices
+Description: Prawn Malai Curry is a traditional Bengali dish made with prawns cooked in a creamy coconut milk sauce with a variety of spices. It's rich and indulgent, with a smooth texture and a sweet, slightly spicy flavor. It's similar to Thai Coconut Soup in terms of its coconut-based sauce.
+Diet: Non-Veg
+Allergy: Shellfish, Dairy
+Course: Main Course"
+Lajawab Chicken,"Chicken, Spices, Yogurt, Almonds",Non-Veg,Main Course,"Dairy, Nuts",Lajawab Chicken is a North Indian dish made with marinated chicken cooked in a spicy sauce with a variety of spices. It has a bold and aromatic flavor with a mix of spices like cumin and coriander. It's similar to Chicken Tikka Masala in terms of its rich sauce but with a more intense spice profile.,"Chicken Tikka Masala, Butter Chicken","Name: Lajawab Chicken
+Ingredients: Chicken, Spices, Yogurt, Almonds
+Description: Lajawab Chicken is a North Indian dish made with marinated chicken cooked in a spicy sauce with a variety of spices. It has a bold and aromatic flavor with a mix of spices like cumin and coriander. It's similar to Chicken Tikka Masala in terms of its rich sauce but with a more intense spice profile.
+Diet: Non-Veg
+Allergy: Dairy, Nuts
+Course: Main Course"
+Beef Kebabs,"Beef, Spices, Onions, Herbs",Non-Veg,Main Course,,"Beef Kebabs are a popular dish made by grilling marinated beef on skewers with a mix of spices and herbs. It's tender and flavorful, with a smoky note from the grill. It's similar to Shawarma in terms of its grilled meat format but with a more robust beef flavor.","Shawarma, Gyro Wrap","Name: Beef Kebabs
+Ingredients: Beef, Spices, Onions, Herbs
+Description: Beef Kebabs are a popular dish made by grilling marinated beef on skewers with a mix of spices and herbs. It's tender and flavorful, with a smoky note from the grill. It's similar to Shawarma in terms of its grilled meat format but with a more robust beef flavor.
+Diet: Non-Veg
+Allergy: nan
+Course: Main Course"
+Moussaka,"Eggplant, Minced Meat, Bechamel Sauce",Non-Veg,Main Course,"Gluten, Dairy","Moussaka is a traditional Greek dish made with layered eggplant, meat sauce, and béchamel sauce, baked until golden. It's rich and indulgent, with a mix of textures from the crispy eggplant and smooth sauce. It's similar to Lasagna in terms of its layered format but with a more rustic flavor.","Lasagna, Shepherd's Pie","Name: Moussaka
+Ingredients: Eggplant, Minced Meat, Bechamel Sauce
+Description: Moussaka is a traditional Greek dish made with layered eggplant, meat sauce, and béchamel sauce, baked until golden. It's rich and indulgent, with a mix of textures from the crispy eggplant and smooth sauce. It's similar to Lasagna in terms of its layered format but with a more rustic flavor.
+Diet: Non-Veg
+Allergy: Gluten, Dairy
+Course: Main Course"
+Baida Roti,"Chicken, Egg, Spices, Paratha",Non-Veg,Snack,"Gluten, Eggs","Baida Roti is a traditional Indian flatbread made with a mixture of wheat flour and eggs, often served with a side of chutney or dal. It's crispy on the outside and soft inside, with a slightly savory flavor from the eggs. It's similar to Naan in terms of its flatbread base but with a more delicate flavor.","Naan, Paratha","Name: Baida Roti
+Ingredients: Chicken, Egg, Spices, Paratha
+Description: Baida Roti is a traditional Indian flatbread made with a mixture of wheat flour and eggs, often served with a side of chutney or dal. It's crispy on the outside and soft inside, with a slightly savory flavor from the eggs. It's similar to Naan in terms of its flatbread base but with a more delicate flavor.
+Diet: Non-Veg
+Allergy: Gluten, Eggs
+Course: Snack"
+Tandoori Salmon,"Salmon, Yogurt, Spices, Herbs",Non-Veg,Main Course,Dairy,"Tandoori Salmon is a North Indian dish made by marinating salmon in yogurt and spices, then grilling it in a tandoor oven. It has a smoky flavor and a tender texture, often served with naan or rice. It's similar to Grilled Salmon in terms of its smoky, grilled flavor.","Grilled Salmon, Fish and Chips","Name: Tandoori Salmon
+Ingredients: Salmon, Yogurt, Spices, Herbs
+Description: Tandoori Salmon is a North Indian dish made by marinating salmon in yogurt and spices, then grilling it in a tandoor oven. It has a smoky flavor and a tender texture, often served with naan or rice. It's similar to Grilled Salmon in terms of its smoky, grilled flavor.
+Diet: Non-Veg
+Allergy: Dairy
+Course: Main Course"
+Korma (Parsi),"Chicken, Yogurt, Spices, Cream",Non-Veg,Main Course,Dairy,Korma is a traditional Indian dish made with marinated meat cooked in a mild and creamy sauce with a variety of spices. It has a rich and indulgent flavor with a mix of textures from the tender meat and smooth sauce. It's similar to Chicken Tikka Masala in terms of its creamy sauce but with a more delicate flavor.,"Chicken Tikka Masala, Butter Chicken","Name: Korma (Parsi)
+Ingredients: Chicken, Yogurt, Spices, Cream
+Description: Korma is a traditional Indian dish made with marinated meat cooked in a mild and creamy sauce with a variety of spices. It has a rich and indulgent flavor with a mix of textures from the tender meat and smooth sauce. It's similar to Chicken Tikka Masala in terms of its creamy sauce but with a more delicate flavor.
+Diet: Non-Veg
+Allergy: Dairy
+Course: Main Course"
+Vindaloo,"Pork, Vinegar, Spices",Non-Veg,Main Course,,Vindaloo is a popular Indian dish made with marinated meat cooked in a spicy tomato-based sauce with a variety of spices. It has a bold and aromatic flavor with a mix of spices like cumin and coriander. It's similar to Chicken Tikka Masala in terms of its rich sauce but with a more intense heat.,"Chicken Tikka Masala, Laal Murg","Name: Vindaloo
+Ingredients: Pork, Vinegar, Spices
+Description: Vindaloo is a popular Indian dish made with marinated meat cooked in a spicy tomato-based sauce with a variety of spices. It has a bold and aromatic flavor with a mix of spices like cumin and coriander. It's similar to Chicken Tikka Masala in terms of its rich sauce but with a more intense heat.
+Diet: Non-Veg
+Allergy: nan
+Course: Main Course"
+Fennel Fish Curry,"Fish, Fennel, Coconut Milk, Spices",Non-Veg,Main Course,Fish,"Fennel Fish Curry is a traditional South Indian dish made with fish cooked in a spicy sauce with fennel seeds and a variety of spices. It has a bold and aromatic flavor with a mix of spices like cumin and coriander. It's similar to Thai Fish Curry in terms of its bold, spicy flavors.","Thai Fish Curry, Seafood Paella","Name: Fennel Fish Curry
+Ingredients: Fish, Fennel, Coconut Milk, Spices
+Description: Fennel Fish Curry is a traditional South Indian dish made with fish cooked in a spicy sauce with fennel seeds and a variety of spices. It has a bold and aromatic flavor with a mix of spices like cumin and coriander. It's similar to Thai Fish Curry in terms of its bold, spicy flavors.
+Diet: Non-Veg
+Allergy: Fish
+Course: Main Course"
+Prawn Balchao,"Prawns, Spices, Tamarind, Vinegar",Non-Veg,Main Course,Shellfish,"Prawn Balchao is a spicy curry made with prawns, vinegar, and a variety of spices. It has a tangy and slightly sweet flavor, with a rich texture from the prawns. It's similar to Thai Shrimp Curry in terms of its spicy and sour flavors.","Thai Shrimp Curry, Seafood Paella","Name: Prawn Balchao
+Ingredients: Prawns, Spices, Tamarind, Vinegar
+Description: Prawn Balchao is a spicy curry made with prawns, vinegar, and a variety of spices. It has a tangy and slightly sweet flavor, with a rich texture from the prawns. It's similar to Thai Shrimp Curry in terms of its spicy and sour flavors.
+Diet: Non-Veg
+Allergy: Shellfish
+Course: Main Course"
+Chicken Tikka Masala,"Chicken, Yogurt, Spices, Cream",Non-Veg,Main Course,Dairy,Chicken Tikka Masala is a popular Indian dish made with marinated chicken cooked in a creamy tomato-based sauce with a variety of spices. It has a rich and indulgent flavor with a mix of textures from the tender chicken and smooth sauce. It's similar to Butter Chicken in terms of its creamy sauce but with a more delicate flavor.,"Butter Chicken, Korma","Name: Chicken Tikka Masala
+Ingredients: Chicken, Yogurt, Spices, Cream
+Description: Chicken Tikka Masala is a popular Indian dish made with marinated chicken cooked in a creamy tomato-based sauce with a variety of spices. It has a rich and indulgent flavor with a mix of textures from the tender chicken and smooth sauce. It's similar to Butter Chicken in terms of its creamy sauce but with a more delicate flavor.
+Diet: Non-Veg
+Allergy: Dairy
+Course: Main Course"
+Goan Fish Curry,"Fish, Coconut Milk, Spices",Non-Veg,Main Course,Fish,"Goan Fish Curry is a traditional South Indian dish made with fish cooked in a spicy coconut milk sauce with a variety of spices. It has a bold and aromatic flavor with a mix of spices like cumin and coriander. It's similar to Thai Fish Curry in terms of its bold, spicy flavors.","Thai Fish Curry, Seafood Paella","Name: Goan Fish Curry
+Ingredients: Fish, Coconut Milk, Spices
+Description: Goan Fish Curry is a traditional South Indian dish made with fish cooked in a spicy coconut milk sauce with a variety of spices. It has a bold and aromatic flavor with a mix of spices like cumin and coriander. It's similar to Thai Fish Curry in terms of its bold, spicy flavors.
+Diet: Non-Veg
+Allergy: Fish
+Course: Main Course"
+Chicken Saagwala,"Chicken, Mustard Greens, Spices",Non-Veg,Main Course,Dairy,Chicken Saagwala is a North Indian dish made with chicken cooked in a spicy spinach sauce with a variety of spices. It has a bold and aromatic flavor with a mix of spices like cumin and coriander. It's similar to Palak Paneer in terms of its spinach base but with a more robust flavor.,"Palak Paneer, Spinach Curry","Name: Chicken Saagwala
+Ingredients: Chicken, Mustard Greens, Spices
+Description: Chicken Saagwala is a North Indian dish made with chicken cooked in a spicy spinach sauce with a variety of spices. It has a bold and aromatic flavor with a mix of spices like cumin and coriander. It's similar to Palak Paneer in terms of its spinach base but with a more robust flavor.
+Diet: Non-Veg
+Allergy: Dairy
+Course: Main Course"
+Pork Vindaloo,"Pork, Spices, Vinegar, Garlic",Non-Veg,Main Course,,Pork Vindaloo is a spicy Indian dish made with marinated pork cooked in a tomato-based sauce with a variety of spices. It has a bold and aromatic flavor with a mix of spices like cumin and coriander. It's similar to Chicken Tikka Masala in terms of its rich sauce but with a more intense heat.,"Chicken Tikka Masala, Laal Murg","Name: Pork Vindaloo
+Ingredients: Pork, Spices, Vinegar, Garlic
+Description: Pork Vindaloo is a spicy Indian dish made with marinated pork cooked in a tomato-based sauce with a variety of spices. It has a bold and aromatic flavor with a mix of spices like cumin and coriander. It's similar to Chicken Tikka Masala in terms of its rich sauce but with a more intense heat.
+Diet: Non-Veg
+Allergy: nan
+Course: Main Course"
+Dhansak,"Lamb, Lentils, Vegetables, Spices",Non-Veg,Main Course,Legumes,"Dhansak is a traditional Parsi dish made with lamb cooked in a sweet and sour sauce with a variety of spices. It has a bold and aromatic flavor with a mix of spices like cumin and coriander. It's similar to Beef Stew in terms of its hearty, comforting nature.","Beef Stew, Rogan Josh","Name: Dhansak
+Ingredients: Lamb, Lentils, Vegetables, Spices
+Description: Dhansak is a traditional Parsi dish made with lamb cooked in a sweet and sour sauce with a variety of spices. It has a bold and aromatic flavor with a mix of spices like cumin and coriander. It's similar to Beef Stew in terms of its hearty, comforting nature.
+Diet: Non-Veg
+Allergy: Legumes
+Course: Main Course"
+Mutton Shami Kebab,"Mutton, Lentils, Spices, Herbs",Non-Veg,Snack,Legumes,"Mutton Shami Kebab is a traditional Indian dish made with minced lamb cooked on skewers with a mix of spices and herbs. It's tender and flavorful, with a smoky note from the grill. It's similar to Shawarma in terms of its grilled meat format but with a more robust lamb flavor.","Shawarma, Gyro Wrap","Name: Mutton Shami Kebab
+Ingredients: Mutton, Lentils, Spices, Herbs
+Description: Mutton Shami Kebab is a traditional Indian dish made with minced lamb cooked on skewers with a mix of spices and herbs. It's tender and flavorful, with a smoky note from the grill. It's similar to Shawarma in terms of its grilled meat format but with a more robust lamb flavor.
+Diet: Non-Veg
+Allergy: Legumes
+Course: Snack"
+Egg Curry,"Eggs, Spices, Tomato, Coconut Milk",Non-Veg,Main Course,"Eggs, Dairy",Egg Curry is a popular Indian dish made with boiled eggs cooked in a spicy sauce with a variety of spices. It has a bold and aromatic flavor with a mix of spices like cumin and coriander. It's similar to Chicken Tikka Masala in terms of its rich sauce but with a more delicate egg flavor.,"Chicken Tikka Masala, Butter Chicken","Name: Egg Curry
+Ingredients: Eggs, Spices, Tomato, Coconut Milk
+Description: Egg Curry is a popular Indian dish made with boiled eggs cooked in a spicy sauce with a variety of spices. It has a bold and aromatic flavor with a mix of spices like cumin and coriander. It's similar to Chicken Tikka Masala in terms of its rich sauce but with a more delicate egg flavor.
+Diet: Non-Veg
+Allergy: Eggs, Dairy
+Course: Main Course"
+Prawn Masala,"Prawns, Spices, Coconut Milk",Non-Veg,Main Course,"Shellfish, Dairy",Prawn Masala is a popular Indian dish made with prawns cooked in a spicy sauce with a variety of spices. It has a bold and aromatic flavor with a mix of spices like cumin and coriander. It's similar to Thai Shrimp Curry in terms of its spicy and sour flavors.,"Thai Shrimp Curry, Seafood Paella","Name: Prawn Masala
+Ingredients: Prawns, Spices, Coconut Milk
+Description: Prawn Masala is a popular Indian dish made with prawns cooked in a spicy sauce with a variety of spices. It has a bold and aromatic flavor with a mix of spices like cumin and coriander. It's similar to Thai Shrimp Curry in terms of its spicy and sour flavors.
+Diet: Non-Veg
+Allergy: Shellfish, Dairy
+Course: Main Course"
+Khachapuri,"Cheese, Eggs, Flour",Non-Veg,Main Course,Dairy,"A Georgian bread filled with melted cheese, often buttery and slightly salty.","Focaccia (similar texture, different fillings)","Name: Khachapuri
+Ingredients: Cheese, Eggs, Flour
+Description: A Georgian bread filled with melted cheese, often buttery and slightly salty.
+Diet: Non-Veg
+Allergy: Dairy
+Course: Main Course"
+Paella,"Rice, Saffron, Seafood, Chicken",Non-Veg,Main Course,Shellfish,"Savory Spanish rice dish with seafood or meat, smoky and slightly spicy.",Jambalaya (similar mix of ingredients),"Name: Paella
+Ingredients: Rice, Saffron, Seafood, Chicken
+Description: Savory Spanish rice dish with seafood or meat, smoky and slightly spicy.
+Diet: Non-Veg
+Allergy: Shellfish
+Course: Main Course"
+Tom Yum Soup,"Shrimp, Lemongrass, Chili, Lime",Non-Veg,Soup,Shellfish,"Spicy and sour Thai soup with lemongrass and shrimp, refreshing and aromatic.",Hot and Sour Soup (similar spicy and sour flavors),"Name: Tom Yum Soup
+Ingredients: Shrimp, Lemongrass, Chili, Lime
+Description: Spicy and sour Thai soup with lemongrass and shrimp, refreshing and aromatic.
+Diet: Non-Veg
+Allergy: Shellfish
+Course: Soup"
+Goulash,"Beef, Paprika, Onions, Potatoes",Non-Veg,Main Course,,"Hearty Hungarian beef stew, rich and slightly spicy.","Chili con Carne (similar hearty, spicy flavors)","Name: Goulash
+Ingredients: Beef, Paprika, Onions, Potatoes
+Description: Hearty Hungarian beef stew, rich and slightly spicy.
+Diet: Non-Veg
+Allergy: nan
+Course: Main Course"
+Poutine,"Fries, Cheese Curds, Gravy",Non-Veg,Snack,Dairy,"Canadian dish of fries topped with cheese curds and gravy, savory and comforting.",Disco Fries (similar toppings),"Name: Poutine
+Ingredients: Fries, Cheese Curds, Gravy
+Description: Canadian dish of fries topped with cheese curds and gravy, savory and comforting.
+Diet: Non-Veg
+Allergy: Dairy
+Course: Snack"
+Ceviche,"Fish, Lime Juice, Chili, Cilantro",Non-Veg,Appetizer,Fish,"Raw fish marinated in citrus juices, refreshing and zesty.",Poke (similar raw fish dish),"Name: Ceviche
+Ingredients: Fish, Lime Juice, Chili, Cilantro
+Description: Raw fish marinated in citrus juices, refreshing and zesty.
+Diet: Non-Veg
+Allergy: Fish
+Course: Appetizer"
+Dim Sum,"Dumplings, Pork, Shrimp, Vegetables",Non-Veg,Appetizer,"Gluten, Shellfish","Steamed Chinese dumplings filled with various ingredients, delicate and savory.",Gyoza (similar dumpling concept),"Name: Dim Sum
+Ingredients: Dumplings, Pork, Shrimp, Vegetables
+Description: Steamed Chinese dumplings filled with various ingredients, delicate and savory.
+Diet: Non-Veg
+Allergy: Gluten, Shellfish
+Course: Appetizer"
+Peking Duck,"Duck, Hoisin Sauce, Pancakes",Non-Veg,Main Course,,"Roasted Chinese duck dish, crispy skin with savory and slightly sweet flavors.",Roast Goose (similar roasted bird dish),"Name: Peking Duck
+Ingredients: Duck, Hoisin Sauce, Pancakes
+Description: Roasted Chinese duck dish, crispy skin with savory and slightly sweet flavors.
+Diet: Non-Veg
+Allergy: nan
+Course: Main Course"
+Souvlaki,"Pork, Chicken, Lamb, Pita, Tzatziki",Non-Veg,Main Course,"Gluten, Dairy","Greek skewers of grilled meat, often served with tangy tzatziki sauce.",Shish Kebab (similar grilled skewers),"Name: Souvlaki
+Ingredients: Pork, Chicken, Lamb, Pita, Tzatziki
+Description: Greek skewers of grilled meat, often served with tangy tzatziki sauce.
+Diet: Non-Veg
+Allergy: Gluten, Dairy
+Course: Main Course"
+Paella Valenciana,"Rice, Saffron, Rabbit, Chicken, Beans",Non-Veg,Main Course,,"Traditional Spanish paella with chicken, rabbit, and vegetables, rich and savory.",Jambalaya (similar mix of ingredients),"Name: Paella Valenciana
+Ingredients: Rice, Saffron, Rabbit, Chicken, Beans
+Description: Traditional Spanish paella with chicken, rabbit, and vegetables, rich and savory.
+Diet: Non-Veg
+Allergy: nan
+Course: Main Course"
+Beef Wellington,"Beef Tenderloin, Puff Pastry, Mushrooms",Non-Veg,Main Course,"Gluten, Dairy","British dish of beef wrapped in puff pastry, rich and savory.",Beef Bourguignon (similar rich flavors),"Name: Beef Wellington
+Ingredients: Beef Tenderloin, Puff Pastry, Mushrooms
+Description: British dish of beef wrapped in puff pastry, rich and savory.
+Diet: Non-Veg
+Allergy: Gluten, Dairy
+Course: Main Course"
+Sashimi,"Raw Fish, Wasabi, Soy Sauce",Non-Veg,Appetizer,Fish,"Raw Japanese fish sliced into thin pieces, fresh and delicate.",Carpaccio (similar raw dish concept),"Name: Sashimi
+Ingredients: Raw Fish, Wasabi, Soy Sauce
+Description: Raw Japanese fish sliced into thin pieces, fresh and delicate.
+Diet: Non-Veg
+Allergy: Fish
+Course: Appetizer"
+Kimchi Jjigae,"Kimchi, Tofu, Pork, Chili",Non-Veg,Soup,"Pork, Soy","Spicy Korean stew made with kimchi and often pork or seafood, bold and savory.",Tom Yum Soup (similar spicy and sour flavors),"Name: Kimchi Jjigae
+Ingredients: Kimchi, Tofu, Pork, Chili
+Description: Spicy Korean stew made with kimchi and often pork or seafood, bold and savory.
+Diet: Non-Veg
+Allergy: Pork, Soy
+Course: Soup"
+Maki,"Rice, Seaweed, Fish, Vegetables",Non-Veg,Main Course,"Fish, Seaweed","A type of Japanese sushi roll, often filled with fish or vegetables, wrapped in seaweed and rice. Delicate and fresh.",Temaki (similar sushi concept),"Name: Maki
+Ingredients: Rice, Seaweed, Fish, Vegetables
+Description: A type of Japanese sushi roll, often filled with fish or vegetables, wrapped in seaweed and rice. Delicate and fresh.
+Diet: Non-Veg
+Allergy: Fish, Seaweed
+Course: Main Course"
+Bangers and Mash,"Sausages, Potatoes, Onion Gravy",Non-Veg,Main Course,,"British dish of sausages and mashed potatoes, hearty and comforting.",Sausage Gravy over Mashed Potatoes (similar hearty flavors),"Name: Bangers and Mash
+Ingredients: Sausages, Potatoes, Onion Gravy
+Description: British dish of sausages and mashed potatoes, hearty and comforting.
+Diet: Non-Veg
+Allergy: nan
+Course: Main Course"
+Bouillabaisse,"Fish, Shellfish, Tomatoes, Saffron",Non-Veg,Soup,Fish,"French fish stew originating from Marseille, rich and flavorful with a variety of seafood.",Cioppino (similar seafood stew),"Name: Bouillabaisse
+Ingredients: Fish, Shellfish, Tomatoes, Saffron
+Description: French fish stew originating from Marseille, rich and flavorful with a variety of seafood.
+Diet: Non-Veg
+Allergy: Fish
+Course: Soup"
+Kombdi Vade,"Chicken, Spiced Fritter (Vade)",Non-Veg,Main Course,Gluten,"Indian dish from Maharashtra, consisting of fried chicken and flatbread, savory and comforting.",Chicken Tikka with Naan (similar savory combination),"Name: Kombdi Vade
+Ingredients: Chicken, Spiced Fritter (Vade)
+Description: Indian dish from Maharashtra, consisting of fried chicken and flatbread, savory and comforting.
+Diet: Non-Veg
+Allergy: Gluten
+Course: Main Course"
+Chicken Rezala,"Chicken, Yogurt, Almonds, Spices",Non-Veg,Main Course,"Dairy, Nuts","Indian dish made with marinated chicken cooked in a spicy sauce, rich and aromatic.",Chicken Tikka Masala (similar rich flavors),"Name: Chicken Rezala
+Ingredients: Chicken, Yogurt, Almonds, Spices
+Description: Indian dish made with marinated chicken cooked in a spicy sauce, rich and aromatic.
+Diet: Non-Veg
+Allergy: Dairy, Nuts
+Course: Main Course"
+Bhuna Chicken,"Chicken, Spices, Onions, Tomatoes",Non-Veg,Main Course,,"Indian dish made with marinated chicken cooked in a spicy tomato-based sauce, flavorful and spicy.",Chicken Fajitas (similar spicy flavors),"Name: Bhuna Chicken
+Ingredients: Chicken, Spices, Onions, Tomatoes
+Description: Indian dish made with marinated chicken cooked in a spicy tomato-based sauce, flavorful and spicy.
+Diet: Non-Veg
+Allergy: nan
+Course: Main Course"
+Keema Matar,"Minced Meat, Green Peas, Onions, Spices",Non-Veg,Main Course,,"Indian dish made with minced meat and peas in a spicy sauce, hearty and savory.",Shepherd's Pie (similar hearty flavors),"Name: Keema Matar
+Ingredients: Minced Meat, Green Peas, Onions, Spices
+Description: Indian dish made with minced meat and peas in a spicy sauce, hearty and savory.
+Diet: Non-Veg
+Allergy: nan
+Course: Main Course"
+Chilli Chicken,"Chicken, Bell Peppers, Garlic, Chili Sauce",Non-Veg,Main Course,,"Indian-Chinese dish made with chicken in a spicy sauce, spicy and savory.",General Tso's Chicken (similar spicy flavors),"Name: Chilli Chicken
+Ingredients: Chicken, Bell Peppers, Garlic, Chili Sauce
+Description: Indian-Chinese dish made with chicken in a spicy sauce, spicy and savory.
+Diet: Non-Veg
+Allergy: nan
+Course: Main Course"
+Methi Malai Murg,"Chicken, Fenugreek, Cream, Spices",Non-Veg,Main Course,Dairy,"Indian dish made with chicken in a creamy fenugreek sauce, creamy and aromatic.",Chicken Tikka Masala (similar creamy sauce),"Name: Methi Malai Murg
+Ingredients: Chicken, Fenugreek, Cream, Spices
+Description: Indian dish made with chicken in a creamy fenugreek sauce, creamy and aromatic.
+Diet: Non-Veg
+Allergy: Dairy
+Course: Main Course"
+Lasagna,"Pasta Sheets, Minced Meat, Tomato Sauce, Cheese",Non-Veg,Main Course,"Gluten, Dairy","Italian layered pasta dish made with meat sauce and cheese, rich and comforting.",Cannelloni (similar layered pasta concept),"Name: Lasagna
+Ingredients: Pasta Sheets, Minced Meat, Tomato Sauce, Cheese
+Description: Italian layered pasta dish made with meat sauce and cheese, rich and comforting.
+Diet: Non-Veg
+Allergy: Gluten, Dairy
+Course: Main Course"
+Carbonara,"Pasta, Eggs, Bacon, Parmesan, Cream",Non-Veg,Main Course,"Gluten, Dairy, Eggs","Italian pasta dish made with bacon or pancetta, eggs, and parmesan cheese, creamy and savory.",Fettuccine Alfredo (similar creamy pasta dish),"Name: Carbonara
+Ingredients: Pasta, Eggs, Bacon, Parmesan, Cream
+Description: Italian pasta dish made with bacon or pancetta, eggs, and parmesan cheese, creamy and savory.
+Diet: Non-Veg
+Allergy: Gluten, Dairy, Eggs
+Course: Main Course"
+Shrimp Scampi,"Shrimp, Garlic, Butter, Lemon, Pasta",Non-Veg,Main Course,"Shellfish, Gluten, Dairy","Italian-American dish made with shrimp sautéed in garlic butter, light and savory.",Garlic Prawns (similar garlic-infused seafood dish),"Name: Shrimp Scampi
+Ingredients: Shrimp, Garlic, Butter, Lemon, Pasta
+Description: Italian-American dish made with shrimp sautéed in garlic butter, light and savory.
+Diet: Non-Veg
+Allergy: Shellfish, Gluten, Dairy
+Course: Main Course"
+Beef Stroganoff,"Beef, Mushrooms, Sour Cream, Onions",Non-Veg,Main Course,Dairy,"Russian dish made with sautéed beef in a creamy sauce, served with rice or noodles, rich and savory.",Chicken Stroganoff (similar creamy sauce concept),"Name: Beef Stroganoff
+Ingredients: Beef, Mushrooms, Sour Cream, Onions
+Description: Russian dish made with sautéed beef in a creamy sauce, served with rice or noodles, rich and savory.
+Diet: Non-Veg
+Allergy: Dairy
+Course: Main Course"
+Chicken Parmesan,"Chicken, Parmesan, Tomato Sauce, Mozzarella",Non-Veg,Main Course,"Gluten, Dairy","Italian-American dish made with breaded and fried chicken topped with marinara sauce and melted cheese, crispy and savory.",Chicken Schnitzel (similar breaded and fried concept),"Name: Chicken Parmesan
+Ingredients: Chicken, Parmesan, Tomato Sauce, Mozzarella
+Description: Italian-American dish made with breaded and fried chicken topped with marinara sauce and melted cheese, crispy and savory.
+Diet: Non-Veg
+Allergy: Gluten, Dairy
+Course: Main Course"
+Quiche Lorraine,"Eggs, Bacon, Cream, Pie Crust",Non-Veg,Main Course,"Gluten, Dairy, Eggs","French savory tart made with eggs, cream, and lardons, rich and comforting.",Frittata (similar egg-based dish),"Name: Quiche Lorraine
+Ingredients: Eggs, Bacon, Cream, Pie Crust
+Description: French savory tart made with eggs, cream, and lardons, rich and comforting.
+Diet: Non-Veg
+Allergy: Gluten, Dairy, Eggs
+Course: Main Course"
+Kolkata Mutton Biryani,"Mutton, Rice, Spices, Yogurt, Saffron",Non-Veg,Main Course,Dairy,"Indian rice-based dish made with mutton and spices, aromatic and savory.",Hyderabadi Biryani (similar aromatic rice dish),"Name: Kolkata Mutton Biryani
+Ingredients: Mutton, Rice, Spices, Yogurt, Saffron
+Description: Indian rice-based dish made with mutton and spices, aromatic and savory.
+Diet: Non-Veg
+Allergy: Dairy
+Course: Main Course"
+Chicken Shawarma,"Chicken, Pita, Garlic Sauce, Vegetables",Non-Veg,Main Course,"Gluten, Dairy","Middle Eastern street food made with grilled chicken in a pita with tahini sauce, flavorful and savory.",Gyro (similar street food concept),"Name: Chicken Shawarma
+Ingredients: Chicken, Pita, Garlic Sauce, Vegetables
+Description: Middle Eastern street food made with grilled chicken in a pita with tahini sauce, flavorful and savory.
+Diet: Non-Veg
+Allergy: Gluten, Dairy
+Course: Main Course"
+Ambur Chicken Biryani,"Chicken, Rice, Spices, Yogurt, Saffron",Non-Veg,Main Course,Dairy,"Indian rice-based dish made with chicken and spices, aromatic and savory.",Chicken Tikka Biryani (similar aromatic rice dish),"Name: Ambur Chicken Biryani
+Ingredients: Chicken, Rice, Spices, Yogurt, Saffron
+Description: Indian rice-based dish made with chicken and spices, aromatic and savory.
+Diet: Non-Veg
+Allergy: Dairy
+Course: Main Course"
+Shorba-e-Reshmi,"Chicken, Cream, Almonds, Spices",Non-Veg,Soup,"Dairy, Nuts","Indian soup made with chicken or vegetables in a creamy sauce, rich and comforting.",Cream of Chicken Soup (similar creamy soup concept),"Name: Shorba-e-Reshmi
+Ingredients: Chicken, Cream, Almonds, Spices
+Description: Indian soup made with chicken or vegetables in a creamy sauce, rich and comforting.
+Diet: Non-Veg
+Allergy: Dairy, Nuts
+Course: Soup"
+Chicken Fried Rice,"Rice, Chicken, Vegetables, Soy Sauce, Eggs",Non-Veg,Main Course,"Gluten, Eggs, Soy","Chinese dish made with stir-fried rice and chicken, savory and slightly spicy.",Nasi Goreng (similar fried rice concept),"Name: Chicken Fried Rice
+Ingredients: Rice, Chicken, Vegetables, Soy Sauce, Eggs
+Description: Chinese dish made with stir-fried rice and chicken, savory and slightly spicy.
+Diet: Non-Veg
+Allergy: Gluten, Eggs, Soy
+Course: Main Course"
+Kerala Beef Fry,"Beef, Black Pepper, Curry Leaves, Coconut Oil",Non-Veg,Main Course,,"Spicy, peppery, deep umami flavor",Black Pepper Beef Stir-Fry,"Name: Kerala Beef Fry
+Ingredients: Beef, Black Pepper, Curry Leaves, Coconut Oil
+Description: Spicy, peppery, deep umami flavor
+Diet: Non-Veg
+Allergy: nan
+Course: Main Course"
+Chettinad Beef Curry,"Beef, Chettinad Masala, Tomatoes, Coconut Milk",Non-Veg,Main Course,,"Fiery hot, aromatic, coconut-based gravy",Rendang,"Name: Chettinad Beef Curry
+Ingredients: Beef, Chettinad Masala, Tomatoes, Coconut Milk
+Description: Fiery hot, aromatic, coconut-based gravy
+Diet: Non-Veg
+Allergy: nan
+Course: Main Course"
+Kolhapuri Chicken,"Chicken, Kolhapuri Masala, Yogurt, Garlic",Non-Veg,Main Course,Dairy,"Extremely spicy, smoky, and flavorful",Chicken Vindaloo,"Name: Kolhapuri Chicken
+Ingredients: Chicken, Kolhapuri Masala, Yogurt, Garlic
+Description: Extremely spicy, smoky, and flavorful
+Diet: Non-Veg
+Allergy: Dairy
+Course: Main Course"
+Tonkatsu,"Pork Cutlet, Panko, Cabbage, Tonkatsu Sauce",Non-Veg,Main Course,"Gluten, Eggs, Dairy","Crispy, savory, juicy pork cutlet",Chicken Schnitzel,"Name: Tonkatsu
+Ingredients: Pork Cutlet, Panko, Cabbage, Tonkatsu Sauce
+Description: Crispy, savory, juicy pork cutlet
+Diet: Non-Veg
+Allergy: Gluten, Eggs, Dairy
+Course: Main Course"
+Jajangmyeon,"Wheat Noodles, Black Bean Sauce, Pork, Vegetables",Non-Veg,Main Course,"Gluten, Soy","Deep umami, sweet, and salty black bean sauce noodles",Zhajiangmian,"Name: Jajangmyeon
+Ingredients: Wheat Noodles, Black Bean Sauce, Pork, Vegetables
+Description: Deep umami, sweet, and salty black bean sauce noodles
+Diet: Non-Veg
+Allergy: Gluten, Soy
+Course: Main Course"
+Bulgogi,"Beef, Soy Sauce, Garlic, Sugar, Sesame Oil",Non-Veg,Main Course,Soy,"Sweet, smoky, and tender grilled meat",Teriyaki Chicken,"Name: Bulgogi
+Ingredients: Beef, Soy Sauce, Garlic, Sugar, Sesame Oil
+Description: Sweet, smoky, and tender grilled meat
+Diet: Non-Veg
+Allergy: Soy
+Course: Main Course"
+Takoyaki,"Wheat Flour, Octopus, Tempura Bits, Green Onion, Pickled Ginger",Non-Veg,Snack,"Gluten, Seafood","Crispy outside, creamy, seafood-flavored inside",Fritter Balls (with seafood),"Name: Takoyaki
+Ingredients: Wheat Flour, Octopus, Tempura Bits, Green Onion, Pickled Ginger
+Description: Crispy outside, creamy, seafood-flavored inside
+Diet: Non-Veg
+Allergy: Gluten, Seafood
+Course: Snack"
+Currywurst,"Pork Sausage, Curry Ketchup, Spices",Non-Veg,Snack,,"Spicy, smoky sausage with tangy curry ketchup",Chorizo with BBQ Sauce,"Name: Currywurst
+Ingredients: Pork Sausage, Curry Ketchup, Spices
+Description: Spicy, smoky sausage with tangy curry ketchup
+Diet: Non-Veg
+Allergy: nan
+Course: Snack"
+Schnitzel,"Pork or Veal, Flour, Eggs, Bread Crumbs, Lemon",Non-Veg,Main Course,"Gluten, Eggs","Crispy, breaded meat cutlet",Chicken Fried Steak,"Name: Schnitzel
+Ingredients: Pork or Veal, Flour, Eggs, Bread Crumbs, Lemon
+Description: Crispy, breaded meat cutlet
+Diet: Non-Veg
+Allergy: Gluten, Eggs
+Course: Main Course"
+Bratwurst,"Pork, Spices, Herbs, Casing",Non-Veg,Main Course,,"Juicy, smoky, mildly spiced sausage",Kielbasa,"Name: Bratwurst
+Ingredients: Pork, Spices, Herbs, Casing
+Description: Juicy, smoky, mildly spiced sausage
+Diet: Non-Veg
+Allergy: nan
+Course: Main Course"
+Raclette,"Raclette Cheese, Potatoes, Pickles, Onions",Non-Veg,Main Course,Dairy,"Melted cheese, nutty, creamy",Fondue Cheese,"Name: Raclette
+Ingredients: Raclette Cheese, Potatoes, Pickles, Onions
+Description: Melted cheese, nutty, creamy
+Diet: Non-Veg
+Allergy: Dairy
+Course: Main Course"
+Coq au Vin,"Chicken, Red Wine, Mushrooms, Onions, Garlic",Non-Veg,Main Course,,"Rich, wine-infused, slow-cooked chicken",Beef Bourguignon,"Name: Coq au Vin
+Ingredients: Chicken, Red Wine, Mushrooms, Onions, Garlic
+Description: Rich, wine-infused, slow-cooked chicken
+Diet: Non-Veg
+Allergy: nan
+Course: Main Course"
+Cassoulet,"White Beans, Duck, Sausage, Pork, Herbs",Non-Veg,Main Course,,"Hearty, slow-cooked bean and meat stew",Feijoada,"Name: Cassoulet
+Ingredients: White Beans, Duck, Sausage, Pork, Herbs
+Description: Hearty, slow-cooked bean and meat stew
+Diet: Non-Veg
+Allergy: nan
+Course: Main Course"
+Fish and Chips,"White Fish, Batter, Potatoes, Tartar Sauce",Non-Veg,Main Course,"Gluten, Fish, Dairy","Crispy, flaky fish with tangy vinegar and soft fries",Tempura Fish with Fries,"Name: Fish and Chips
+Ingredients: White Fish, Batter, Potatoes, Tartar Sauce
+Description: Crispy, flaky fish with tangy vinegar and soft fries
+Diet: Non-Veg
+Allergy: Gluten, Fish, Dairy
+Course: Main Course"
+Gulyásleves,"Beef, Paprika, Potatoes, Carrots, Onions",Non-Veg,Soup,,"Spicy, hearty, meaty soup with paprika",Hungarian Pörkölt,"Name: Gulyásleves
+Ingredients: Beef, Paprika, Potatoes, Carrots, Onions
+Description: Spicy, hearty, meaty soup with paprika
+Diet: Non-Veg
+Allergy: nan
+Course: Soup"
+Pljeskavica,"Ground Meat (Beef/Veal), Onions, Spices",Non-Veg,Main Course,,"Juicy, grilled, spiced meat patty",Burger Patty (without bun),"Name: Pljeskavica
+Ingredients: Ground Meat (Beef/Veal), Onions, Spices
+Description: Juicy, grilled, spiced meat patty
+Diet: Non-Veg
+Allergy: nan
+Course: Main Course"
+Chicken 65,"Chicken, Red Chili, Curry Leaves, Yogurt, Ginger",Non-Veg,Snack,Dairy,"Fiery, tangy, deep-fried chicken",Spicy Korean Fried Chicken,"Name: Chicken 65
+Ingredients: Chicken, Red Chili, Curry Leaves, Yogurt, Ginger
+Description: Fiery, tangy, deep-fried chicken
+Diet: Non-Veg
+Allergy: Dairy
+Course: Snack"
+Muttai Varuval,"Eggs, Spices, Curry Leaves, Onions",Non-Veg,Snack,Eggs,"Spicy, stir-fried egg with onions and chilies",Deviled Eggs (spicy version),"Name: Muttai Varuval
+Ingredients: Eggs, Spices, Curry Leaves, Onions
+Description: Spicy, stir-fried egg with onions and chilies
+Diet: Non-Veg
+Allergy: Eggs
+Course: Snack"
+Lamb Vindaloo,"Lamb, Vinegar, Red Chilies, Spices",Non-Veg,Main Course,,"Goan curry with tender lamb, vinegar, and fiery red chilies.","Spicy, tangy, bold.","Name: Lamb Vindaloo
+Ingredients: Lamb, Vinegar, Red Chilies, Spices
+Description: Goan curry with tender lamb, vinegar, and fiery red chilies.
+Diet: Non-Veg
+Allergy: nan
+Course: Main Course"
+Methi Chicken,"Chicken, Fenugreek Leaves, Yogurt, Spices",Non-Veg,Main Course,Dairy,Chicken cooked with fenugreek leaves and spices.,"Earthy, slightly bitter, aromatic.","Name: Methi Chicken
+Ingredients: Chicken, Fenugreek Leaves, Yogurt, Spices
+Description: Chicken cooked with fenugreek leaves and spices.
+Diet: Non-Veg
+Allergy: Dairy
+Course: Main Course"
+Prawns in Coconut Curry,"Prawns, Coconut Milk, Spices, Curry Leaves",Non-Veg,Main Course,Shellfish,Prawns simmered in a creamy coconut milk-based gravy.,"Creamy, mildly sweet, coconutty.","Name: Prawns in Coconut Curry
+Ingredients: Prawns, Coconut Milk, Spices, Curry Leaves
+Description: Prawns simmered in a creamy coconut milk-based gravy.
+Diet: Non-Veg
+Allergy: Shellfish
+Course: Main Course"
+Malvani Fish Curry,"Fish, Coconut, Malvani Masala, Tamarind",Non-Veg,Main Course,Fish,Konkan-style fish curry with coconut and kokum.,"Tangy, spicy, coconutty.","Name: Malvani Fish Curry
+Ingredients: Fish, Coconut, Malvani Masala, Tamarind
+Description: Konkan-style fish curry with coconut and kokum.
+Diet: Non-Veg
+Allergy: Fish
+Course: Main Course"
+Goan Xacuti,"Chicken, Coconut, Roasted Spices, Vinegar",Non-Veg,Main Course,,"Rich Goan curry with roasted spices, coconut, and meat/vegetables.","Complex, nutty, fiery.","Name: Goan Xacuti
+Ingredients: Chicken, Coconut, Roasted Spices, Vinegar
+Description: Rich Goan curry with roasted spices, coconut, and meat/vegetables.
+Diet: Non-Veg
+Allergy: nan
+Course: Main Course"
+Sorpotel,"Pork, Vinegar, Spices, Liver, Bone Marrow",Non-Veg,Main Course,,"Goan pork stew with vinegar and spices, slow-cooked.","Tangy, spicy, rich.","Name: Sorpotel
+Ingredients: Pork, Vinegar, Spices, Liver, Bone Marrow
+Description: Goan pork stew with vinegar and spices, slow-cooked.
+Diet: Non-Veg
+Allergy: nan
+Course: Main Course"
+Mutton Chops Curry,"Mutton Chops, Spices, Tomato, Yogurt",Non-Veg,Main Course,Dairy,Tender mutton chops cooked in a spicy onion-tomato gravy.,"Rich, spicy, hearty.","Name: Mutton Chops Curry
+Ingredients: Mutton Chops, Spices, Tomato, Yogurt
+Description: Tender mutton chops cooked in a spicy onion-tomato gravy.
+Diet: Non-Veg
+Allergy: Dairy
+Course: Main Course"
+Kerala Prawn Roast,"Prawns, Black Pepper, Curry Leaves, Coconut Oil",Non-Veg,Main Course,Shellfish,Prawns stir-fried with roasted spices and coconut.,"Fiery, coconutty, smoky.","Name: Kerala Prawn Roast
+Ingredients: Prawns, Black Pepper, Curry Leaves, Coconut Oil
+Description: Prawns stir-fried with roasted spices and coconut.
+Diet: Non-Veg
+Allergy: Shellfish
+Course: Main Course"
+Chicken Ularthiyathu,"Chicken, Coconut, Spices, Curry Leaves",Non-Veg,Main Course,,Kerala-style shredded chicken cooked with coconut and spices.,"Dry, spicy, coconutty.","Name: Chicken Ularthiyathu
+Ingredients: Chicken, Coconut, Spices, Curry Leaves
+Description: Kerala-style shredded chicken cooked with coconut and spices.
+Diet: Non-Veg
+Allergy: nan
+Course: Main Course"
+Chicken Frankie,"Chicken, Paratha, Onion, Chutney, Spices",Non-Veg,Snack,"Gluten, Dairy",Spiced chicken wrapped in a flaky paratha with chutneys.,"Tangy, spicy, juicy.","Name: Chicken Frankie
+Ingredients: Chicken, Paratha, Onion, Chutney, Spices
+Description: Spiced chicken wrapped in a flaky paratha with chutneys.
+Diet: Non-Veg
+Allergy: Gluten, Dairy
+Course: Snack"
+Egg Roll (Indo-Chinese),"Egg, Flour Wrapper, Vegetables, Chili Sauce",Non-Veg,Snack,"Gluten, Eggs",Scrambled egg and veggies wrapped in a paratha with sauces.,"Savory, spicy, umami.","Name: Egg Roll (Indo-Chinese)
+Ingredients: Egg, Flour Wrapper, Vegetables, Chili Sauce
+Description: Scrambled egg and veggies wrapped in a paratha with sauces.
+Diet: Non-Veg
+Allergy: Gluten, Eggs
+Course: Snack"
+Hakka Chili Chicken,"Chicken, Chili Sauce, Bell Peppers, Garlic, Soy Sauce",Non-Veg,Main Course,"Gluten, Soy",Indo-Chinese stir-fried chicken with green chilies and soy sauce.,"Fiery, savory, garlicky.","Name: Hakka Chili Chicken
+Ingredients: Chicken, Chili Sauce, Bell Peppers, Garlic, Soy Sauce
+Description: Indo-Chinese stir-fried chicken with green chilies and soy sauce.
+Diet: Non-Veg
+Allergy: Gluten, Soy
+Course: Main Course"
+Garlic Lemon Chicken,"Chicken, Garlic, Lemon, Herbs, Olive Oil",Non-Veg,Main Course,,Grilled chicken marinated in garlic and lemon.,"Zesty, garlicky, juicy.","Name: Garlic Lemon Chicken
+Ingredients: Chicken, Garlic, Lemon, Herbs, Olive Oil
+Description: Grilled chicken marinated in garlic and lemon.
+Diet: Non-Veg
+Allergy: nan
+Course: Main Course"
+Chicken Biryani (Hyderabadi),"Chicken, Basmati Rice, Spices, Yogurt, Saffron",Non-Veg,Main Course,Dairy,Fragrant basmati rice layered with spiced chicken and saffron.,"Aromatic, spicy, rich.","Name: Chicken Biryani (Hyderabadi)
+Ingredients: Chicken, Basmati Rice, Spices, Yogurt, Saffron
+Description: Fragrant basmati rice layered with spiced chicken and saffron.
+Diet: Non-Veg
+Allergy: Dairy
+Course: Main Course"
+Mutton Biryani (Kashmiri),"Mutton, Basmati Rice, Spices, Yogurt, Saffron, Dried Fruits",Non-Veg,Main Course,Dairy,Kashmiri-style biryani with tender mutton and dried fruits.,"Sweet-savory, aromatic, rich.","Name: Mutton Biryani (Kashmiri)
+Ingredients: Mutton, Basmati Rice, Spices, Yogurt, Saffron, Dried Fruits
+Description: Kashmiri-style biryani with tender mutton and dried fruits.
+Diet: Non-Veg
+Allergy: Dairy
+Course: Main Course"
+Malabar Chicken Curry,"Chicken, Coconut Milk, Malabar Masala, Curry Leaves",Non-Veg,Main Course,,Kerala-style coconut milk-based chicken curry.,"Creamy, spicy, coconutty.","Name: Malabar Chicken Curry
+Ingredients: Chicken, Coconut Milk, Malabar Masala, Curry Leaves
+Description: Kerala-style coconut milk-based chicken curry.
+Diet: Non-Veg
+Allergy: nan
+Course: Main Course"
+Kheema Pav (Mumbai Style),"Minced Meat, Spices, Pav, Onions, Ginger",Non-Veg,Snack,Gluten,Spiced minced meat served with buttered bread rolls.,"Savory, spicy, buttery.","Name: Kheema Pav (Mumbai Style)
+Ingredients: Minced Meat, Spices, Pav, Onions, Ginger
+Description: Spiced minced meat served with buttered bread rolls.
+Diet: Non-Veg
+Allergy: Gluten
+Course: Snack"
+Prawn Pulao,"Prawns, Basmati Rice, Spices, Onions, Garlic",Non-Veg,Main Course,"Shellfish, Gluten",Fragrant rice cooked with prawns and aromatic spices.,"Light, aromatic, savory.","Name: Prawn Pulao
+Ingredients: Prawns, Basmati Rice, Spices, Onions, Garlic
+Description: Fragrant rice cooked with prawns and aromatic spices.
+Diet: Non-Veg
+Allergy: Shellfish, Gluten
+Course: Main Course"
+Tandoori Shrimp,"Shrimp, Yogurt, Tandoori Masala, Lemon, Spices",Non-Veg,Main Course,"Shellfish, Dairy","Shrimp marinated in yogurt and spices, grilled in a tandoor.","Smoky, spicy, juicy.","Name: Tandoori Shrimp
+Ingredients: Shrimp, Yogurt, Tandoori Masala, Lemon, Spices
+Description: Shrimp marinated in yogurt and spices, grilled in a tandoor.
+Diet: Non-Veg
+Allergy: Shellfish, Dairy
+Course: Main Course"
+Chicken Caesar Salad,"Chicken, Lettuce, Croutons, Parmesan, Caesar Dressing",Non-Veg,Appetizer,"Gluten, Dairy, Eggs","Romaine lettuce, grilled chicken, croutons, and Caesar dressing.","Creamy, savory, crunchy.","Name: Chicken Caesar Salad
+Ingredients: Chicken, Lettuce, Croutons, Parmesan, Caesar Dressing
+Description: Romaine lettuce, grilled chicken, croutons, and Caesar dressing.
+Diet: Non-Veg
+Allergy: Gluten, Dairy, Eggs
+Course: Appetizer"
+Beef Tacos,"Beef, Tortillas, Lettuce, Tomato, Cheese, Salsa",Non-Veg,Main Course,"Gluten, Dairy",Seasoned beef in corn tortillas with salsa and guacamole.,"Spicy, savory, fresh.","Name: Beef Tacos
+Ingredients: Beef, Tortillas, Lettuce, Tomato, Cheese, Salsa
+Description: Seasoned beef in corn tortillas with salsa and guacamole.
+Diet: Non-Veg
+Allergy: Gluten, Dairy
+Course: Main Course"
+Sali Boti,"Pork, Spices, Onions, Crispy Potato Straws (Sali)",Non-Veg,Main Course,,Parsi dish of meat (often mutton) cooked with dried apricots and potatoes.,"Sweet-savory, tangy, rich.","Name: Sali Boti
+Ingredients: Pork, Spices, Onions, Crispy Potato Straws (Sali)
+Description: Parsi dish of meat (often mutton) cooked with dried apricots and potatoes.
+Diet: Non-Veg
+Allergy: nan
+Course: Main Course"
+Patra Ni Machhi,"Fish, Green Chutney, Colocasia Leaves, Spices",Non-Veg,Main Course,Fish,Parsi-style fish steamed in banana leaves with chutney.,"Tangy, spicy, aromatic.","Name: Patra Ni Machhi
+Ingredients: Fish, Green Chutney, Colocasia Leaves, Spices
+Description: Parsi-style fish steamed in banana leaves with chutney.
+Diet: Non-Veg
+Allergy: Fish
+Course: Main Course"
+Mutton Sukka,"Mutton, Coconut, Spices, Curry Leaves",Non-Veg,Main Course,,Mangalorean dry mutton curry with roasted coconut.,"Spicy, coconutty, crispy.","Name: Mutton Sukka
+Ingredients: Mutton, Coconut, Spices, Curry Leaves
+Description: Mangalorean dry mutton curry with roasted coconut.
+Diet: Non-Veg
+Allergy: nan
+Course: Main Course"
+Mango Pickle Chicken,"Chicken, Mango Pickle, Yogurt, Spices",Non-Veg,Main Course,Dairy,Chicken cooked with tangy mango pickle spices.,"Tangy, spicy, bold.","Name: Mango Pickle Chicken
+Ingredients: Chicken, Mango Pickle, Yogurt, Spices
+Description: Chicken cooked with tangy mango pickle spices.
+Diet: Non-Veg
+Allergy: Dairy
+Course: Main Course"
+Lobster Biryani,"Lobster, Basmati Rice, Spices, Saffron, Yogurt",Non-Veg,Main Course,"Dairy, Shellfish, Gluten",Luxurious biryani made with lobster and basmati rice.,"Rich, aromatic, buttery.","Name: Lobster Biryani
+Ingredients: Lobster, Basmati Rice, Spices, Saffron, Yogurt
+Description: Luxurious biryani made with lobster and basmati rice.
+Diet: Non-Veg
+Allergy: Dairy, Shellfish, Gluten
+Course: Main Course"
+Duck Rogan Josh,"Duck, Yogurt, Spices, Tomatoes, Onions",Non-Veg,Main Course,Dairy,Kashmiri duck curry with yogurt and aromatic spices.,"Rich, spicy, velvety.","Name: Duck Rogan Josh
+Ingredients: Duck, Yogurt, Spices, Tomatoes, Onions
+Description: Kashmiri duck curry with yogurt and aromatic spices.
+Diet: Non-Veg
+Allergy: Dairy
+Course: Main Course"
+Turkish Lahmacun,"Thin Dough, Minced Lamb, Tomatoes, Onions, Spices",Non-Veg,Main Course,Gluten,"Spiced, tangy, crispy flatbread with minced meat",Mexican Tostada,"Name: Turkish Lahmacun
+Ingredients: Thin Dough, Minced Lamb, Tomatoes, Onions, Spices
+Description: Spiced, tangy, crispy flatbread with minced meat
+Diet: Non-Veg
+Allergy: Gluten
+Course: Main Course"
+Moroccan Tagine with Apricots,"Lamb, Apricots, Almonds, Spices, Couscous",Non-Veg,Main Course,"Nuts, Gluten","Sweet, spicy, rich, slow-cooked meat and fruit flavors",Persian Lamb Stew,"Name: Moroccan Tagine with Apricots
+Ingredients: Lamb, Apricots, Almonds, Spices, Couscous
+Description: Sweet, spicy, rich, slow-cooked meat and fruit flavors
+Diet: Non-Veg
+Allergy: Nuts, Gluten
+Course: Main Course"
+Shish Tawook,"Chicken, Yogurt, Garlic, Lemon, Spices",Non-Veg,Main Course,Dairy,"Smoky, tangy, garlicky grilled chicken",Greek Souvlaki,"Name: Shish Tawook
+Ingredients: Chicken, Yogurt, Garlic, Lemon, Spices
+Description: Smoky, tangy, garlicky grilled chicken
+Diet: Non-Veg
+Allergy: Dairy
+Course: Main Course"
+Bakso,"Ground Meat, Tapioca Starch, Spices, Broth, Noodles",Non-Veg,Main Course,Gluten,"Umami-rich, slightly chewy meatballs in broth",Vietnamese Pho Meatballs,"Name: Bakso
+Ingredients: Ground Meat, Tapioca Starch, Spices, Broth, Noodles
+Description: Umami-rich, slightly chewy meatballs in broth
+Diet: Non-Veg
+Allergy: Gluten
+Course: Main Course"
+Prawn Sali Boti,"Prawns, Crispy Potato Straws (Sali), Spices, Onions",Non-Veg,Main Course,Shellfish,"Sweet, tangy, spicy curry with crispy potato straws",Thai Prawn Curry,"Name: Prawn Sali Boti
+Ingredients: Prawns, Crispy Potato Straws (Sali), Spices, Onions
+Description: Sweet, tangy, spicy curry with crispy potato straws
+Diet: Non-Veg
+Allergy: Shellfish
+Course: Main Course"
+Chicken Teriyaki Wrap,"Chicken, Teriyaki Sauce, Lettuce, Tortilla, Sesame Seeds",Non-Veg,Main Course,"Gluten, Soy","Sweet, umami-rich, juicy chicken with a soft wrap",Honey Garlic Chicken Wrap,"Name: Chicken Teriyaki Wrap
+Ingredients: Chicken, Teriyaki Sauce, Lettuce, Tortilla, Sesame Seeds
+Description: Sweet, umami-rich, juicy chicken with a soft wrap
+Diet: Non-Veg
+Allergy: Gluten, Soy
+Course: Main Course"
+Smoked Salmon Bagel,"Bagel, Smoked Salmon, Cream Cheese, Capers, Red Onion",Non-Veg,Breakfast,"Gluten, Dairy, Fish","Smoky, creamy, slightly tangy with a chewy bagel",Lox and Cream Cheese Toast,"Name: Smoked Salmon Bagel
+Ingredients: Bagel, Smoked Salmon, Cream Cheese, Capers, Red Onion
+Description: Smoky, creamy, slightly tangy with a chewy bagel
+Diet: Non-Veg
+Allergy: Gluten, Dairy, Fish
+Course: Breakfast"
+Tandoori Lamb Chops,"Lamb Chops, Yogurt, Tandoori Spices, Lemon",Non-Veg,Main Course,Dairy,"Smoky, spicy, tangy, and juicy",Grilled Harissa Lamb Chops,"Name: Tandoori Lamb Chops
+Ingredients: Lamb Chops, Yogurt, Tandoori Spices, Lemon
+Description: Smoky, spicy, tangy, and juicy
+Diet: Non-Veg
+Allergy: Dairy
+Course: Main Course"
+Fish Amritsari Tacos,"Fish, Amritsari Spices, Tortillas, Slaw, Lemon",Non-Veg,Main Course,"Gluten, Fish","Crispy, tangy, spiced fish with a soft tortilla",Baja Fish Tacos,"Name: Fish Amritsari Tacos
+Ingredients: Fish, Amritsari Spices, Tortillas, Slaw, Lemon
+Description: Crispy, tangy, spiced fish with a soft tortilla
+Diet: Non-Veg
+Allergy: Gluten, Fish
+Course: Main Course"
+Spicy Beef Bulgogi Burrito,"Beef, Bulgogi Sauce, Rice, Tortilla, Vegetables",Non-Veg,Main Course,"Gluten, Dairy","A fusion dish combining Korean bulgogi beef with Mexican burrito elements, spicy and savory.",Korean BBQ Tacos (similar fusion concept),"Name: Spicy Beef Bulgogi Burrito
+Ingredients: Beef, Bulgogi Sauce, Rice, Tortilla, Vegetables
+Description: A fusion dish combining Korean bulgogi beef with Mexican burrito elements, spicy and savory.
+Diet: Non-Veg
+Allergy: Gluten, Dairy
+Course: Main Course"
+Prawn Koliwada,"Prawns, Gram Flour, Spices, Curry Leaves, Lemon",Non-Veg,Snack,"Shellfish, Gluten","Indian street food made with marinated prawns, crispy and spicy.",Prawn Fritters (similar crispy seafood concept),"Name: Prawn Koliwada
+Ingredients: Prawns, Gram Flour, Spices, Curry Leaves, Lemon
+Description: Indian street food made with marinated prawns, crispy and spicy.
+Diet: Non-Veg
+Allergy: Shellfish, Gluten
+Course: Snack"
+Chicken Dhansak,"Chicken, Lentils, Vegetables, Dhansak Masala, Tamarind",Non-Veg,Main Course,,"Parsi dish made with chicken cooked in a sweet and sour curry, flavorful and slightly spicy.",Chicken Tikka Masala (similar rich curry flavors),"Name: Chicken Dhansak
+Ingredients: Chicken, Lentils, Vegetables, Dhansak Masala, Tamarind
+Description: Parsi dish made with chicken cooked in a sweet and sour curry, flavorful and slightly spicy.
+Diet: Non-Veg
+Allergy: nan
+Course: Main Course"
+Patrani Rassa,"Mutton, Coconut, Spices, Ginger, Garlic",Non-Veg,Main Course,,"Indian dish made with fish or meat steamed in banana leaves, aromatic and slightly spicy.",Thai Steamed Fish (similar steaming technique),"Name: Patrani Rassa
+Ingredients: Mutton, Coconut, Spices, Ginger, Garlic
+Description: Indian dish made with fish or meat steamed in banana leaves, aromatic and slightly spicy.
+Diet: Non-Veg
+Allergy: nan
+Course: Main Course"
+Bombay Cutlet,"Minced Meat, Potatoes, Bread Crumbs, Spices, Herbs",Non-Veg,Snack,Gluten,"Indian snack made with a patty of meat or vegetables coated in breadcrumbs, crispy and savory.",Chicken Cutlet (similar crispy patty concept),"Name: Bombay Cutlet
+Ingredients: Minced Meat, Potatoes, Bread Crumbs, Spices, Herbs
+Description: Indian snack made with a patty of meat or vegetables coated in breadcrumbs, crispy and savory.
+Diet: Non-Veg
+Allergy: Gluten
+Course: Snack"
+Kolhapuri Mutton Rassa,"Mutton, Kolhapuri Masala, Onions, Tomatoes, Curry Leaves",Non-Veg,Main Course,,"Indian spicy mutton curry from Kolhapur, bold and savory.",Hyderabadi Haleem (similar rich and spicy flavors),"Name: Kolhapuri Mutton Rassa
+Ingredients: Mutton, Kolhapuri Masala, Onions, Tomatoes, Curry Leaves
+Description: Indian spicy mutton curry from Kolhapur, bold and savory.
+Diet: Non-Veg
+Allergy: nan
+Course: Main Course"
+Hyderabadi Marag,"Mutton, Bone Broth, Spices, Herbs",Non-Veg,Soup,,"Indian soup made with lamb or chicken, aromatic and slightly spicy.",Chicken Noodle Soup (similar comforting soup concept),"Name: Hyderabadi Marag
+Ingredients: Mutton, Bone Broth, Spices, Herbs
+Description: Indian soup made with lamb or chicken, aromatic and slightly spicy.
+Diet: Non-Veg
+Allergy: nan
+Course: Soup"
+Andhra Chicken Curry,"Chicken, Andhra Spices, Onions, Tomatoes, Curry Leaves",Non-Veg,Main Course,,"Indian dish made with chicken in a spicy and tangy curry, flavorful and slightly sour.",Chettinad Chicken (similar spicy curry flavors),"Name: Andhra Chicken Curry
+Ingredients: Chicken, Andhra Spices, Onions, Tomatoes, Curry Leaves
+Description: Indian dish made with chicken in a spicy and tangy curry, flavorful and slightly sour.
+Diet: Non-Veg
+Allergy: nan
+Course: Main Course"
+Kori Chicken,"Chicken, Coconut Milk, Spices, Curry Leaves",Non-Veg,Main Course,,"Mangalorean dish made with chicken cooked in a spicy coconut-based curry, rich and aromatic.",Chicken Tikka Masala (similar creamy curry flavors),"Name: Kori Chicken
+Ingredients: Chicken, Coconut Milk, Spices, Curry Leaves
+Description: Mangalorean dish made with chicken cooked in a spicy coconut-based curry, rich and aromatic.
+Diet: Non-Veg
+Allergy: nan
+Course: Main Course"
+Mangalorean Fish Curry,"Fish, Coconut, Tamarind, Spices",Non-Veg,Main Course,Fish,"Indian dish made with fish in a spicy coconut-based curry, flavorful and slightly sour.",Goan Fish Curry (similar coconut-based curry flavors),"Name: Mangalorean Fish Curry
+Ingredients: Fish, Coconut, Tamarind, Spices
+Description: Indian dish made with fish in a spicy coconut-based curry, flavorful and slightly sour.
+Diet: Non-Veg
+Allergy: Fish
+Course: Main Course"
+Coorg Pork Curry,"Pork, Coorg Masala, Coconut, Curry Leaves",Non-Veg,Main Course,,"Indian dish made with pork in a spicy and slightly sweet curry, rich and savory.",Pork Vindaloo (similar spicy pork flavors),"Name: Coorg Pork Curry
+Ingredients: Pork, Coorg Masala, Coconut, Curry Leaves
+Description: Indian dish made with pork in a spicy and slightly sweet curry, rich and savory.
+Diet: Non-Veg
+Allergy: nan
+Course: Main Course"
+Amritsari Fish Fry,Batter-Fried Fish with Amritsari Spices,Non-Veg,Snack,"Fish, Gluten","Indian dish made with fried fish in a spicy batter, crispy and savory.",Fish and Chips (similar fried fish concept),"Name: Amritsari Fish Fry
+Ingredients: Batter-Fried Fish with Amritsari Spices
+Description: Indian dish made with fried fish in a spicy batter, crispy and savory.
+Diet: Non-Veg
+Allergy: Fish, Gluten
+Course: Snack"
+Bhuna Keema Pav,"Spiced Minced Meat, Buttered Pav",Non-Veg,Main Course,Gluten,"Indian street food made with minced meat in a spicy sauce served with bread, hearty and savory.",Sloppy Joe (similar minced meat concept),"Name: Bhuna Keema Pav
+Ingredients: Spiced Minced Meat, Buttered Pav
+Description: Indian street food made with minced meat in a spicy sauce served with bread, hearty and savory.
+Diet: Non-Veg
+Allergy: Gluten
+Course: Main Course"
+Tonkatsu Ramen,"Breaded Pork Cutlet, Ramen Noodles, Broth",Non-Veg,Main Course,"Gluten, Dairy, Eggs","Japanese noodle soup made with a breaded and fried pork cutlet, savory and comforting.",Chicken Katsu Curry (similar breaded and fried concept),"Name: Tonkatsu Ramen
+Ingredients: Breaded Pork Cutlet, Ramen Noodles, Broth
+Description: Japanese noodle soup made with a breaded and fried pork cutlet, savory and comforting.
+Diet: Non-Veg
+Allergy: Gluten, Dairy, Eggs
+Course: Main Course"
+Spicy Lamb Kofta,"Minced Lamb, Spices, Herbs, Grilled",Non-Veg,Main Course,,"Middle Eastern dish made with lamb skewers, spicy and savory.",Shish Kebab (similar grilled skewers concept),"Name: Spicy Lamb Kofta
+Ingredients: Minced Lamb, Spices, Herbs, Grilled
+Description: Middle Eastern dish made with lamb skewers, spicy and savory.
+Diet: Non-Veg
+Allergy: nan
+Course: Main Course"
+Chicken Piccata,"Chicken, Lemon, Capers, White Wine, Butter",Non-Veg,Main Course,"Dairy, Gluten","Italian dish made with breaded and fried chicken in a lemon-caper sauce, light and savory.",Chicken Schnitzel (similar breaded and fried concept),"Name: Chicken Piccata
+Ingredients: Chicken, Lemon, Capers, White Wine, Butter
+Description: Italian dish made with breaded and fried chicken in a lemon-caper sauce, light and savory.
+Diet: Non-Veg
+Allergy: Dairy, Gluten
+Course: Main Course"
+Shrimp Fra Diavolo,"Shrimp, Tomato, Garlic, Chili, Pasta",Non-Veg,Main Course,"Seafood, Gluten","Italian-American dish made with shrimp in a spicy tomato sauce, spicy and savory.",Spaghetti with Seafood (similar seafood pasta concept),"Name: Shrimp Fra Diavolo
+Ingredients: Shrimp, Tomato, Garlic, Chili, Pasta
+Description: Italian-American dish made with shrimp in a spicy tomato sauce, spicy and savory.
+Diet: Non-Veg
+Allergy: Seafood, Gluten
+Course: Main Course"
+Beef Carpaccio,"Thinly Sliced Beef, Olive Oil, Capers, Parmesan",Non-Veg,Appetizer,Dairy,"Italian dish made with thinly sliced raw beef, fresh and savory.",Sashimi (similar raw dish concept),"Name: Beef Carpaccio
+Ingredients: Thinly Sliced Beef, Olive Oil, Capers, Parmesan
+Description: Italian dish made with thinly sliced raw beef, fresh and savory.
+Diet: Non-Veg
+Allergy: Dairy
+Course: Appetizer"
+Chicken Satay,"Chicken, Peanut Sauce, Lemongrass, Spices, Lime",Non-Veg,Appetizer,Peanuts,"Southeast Asian dish made with grilled chicken skewers, often served with peanut sauce, savory and slightly spicy.",Shish Kebab (similar grilled skewers concept),"Name: Chicken Satay
+Ingredients: Chicken, Peanut Sauce, Lemongrass, Spices, Lime
+Description: Southeast Asian dish made with grilled chicken skewers, often served with peanut sauce, savory and slightly spicy.
+Diet: Non-Veg
+Allergy: Peanuts
+Course: Appetizer"
+Chicken Parsi Curry,"Chicken, Parsi spices, tomatoes, vinegar",Non-Veg,Main Course,,"Parsi dish made with chicken in a sweet and sour curry, flavorful and slightly spicy.",Chicken Tikka Masala (similar rich curry flavors),"Name: Chicken Parsi Curry
+Ingredients: Chicken, Parsi spices, tomatoes, vinegar
+Description: Parsi dish made with chicken in a sweet and sour curry, flavorful and slightly spicy.
+Diet: Non-Veg
+Allergy: nan
+Course: Main Course"
+Lobster Ghatka,"Lobster, ginger, garlic, butter, spices",Non-Veg,Main Course,"Shellfish, Dairy","Indian dish made with lobster in a spicy sauce, rich and savory.",Chili Crab (similar spicy seafood concept),"Name: Lobster Ghatka
+Ingredients: Lobster, ginger, garlic, butter, spices
+Description: Indian dish made with lobster in a spicy sauce, rich and savory.
+Diet: Non-Veg
+Allergy: Shellfish, Dairy
+Course: Main Course"
+Bombay Duck Fry,"Bombay duck fish, spices, lemon, oil",Non-Veg,Main Course,Fish,Crispy fried fish (Bombay duck) coated in spices.,"Salty, crispy, umami.","Name: Bombay Duck Fry
+Ingredients: Bombay duck fish, spices, lemon, oil
+Description: Crispy fried fish (Bombay duck) coated in spices.
+Diet: Non-Veg
+Allergy: Fish
+Course: Main Course"
+Kadai Chicken,"Chicken, bell peppers, tomatoes, spices",Non-Veg,Main Course,,Chicken cooked in a tomato-onion gravy with roasted spices.,"Fiery, smoky, tangy.","Name: Kadai Chicken
+Ingredients: Chicken, bell peppers, tomatoes, spices
+Description: Chicken cooked in a tomato-onion gravy with roasted spices.
+Diet: Non-Veg
+Allergy: nan
+Course: Main Course"
+Mutton Do Pyaza,"Mutton, onions, tomatoes, spices",Non-Veg,Main Course,,Mutton curry with double the onions and aromatic spices.,"Savory, sweet-onion flavor, hearty.","Name: Mutton Do Pyaza
+Ingredients: Mutton, onions, tomatoes, spices
+Description: Mutton curry with double the onions and aromatic spices.
+Diet: Non-Veg
+Allergy: nan
+Course: Main Course"
+Masala Egg Bhurji,"Eggs, onions, tomatoes, spices, herbs",Non-Veg,Breakfast,Eggs,"Spiced scrambled eggs with onions, tomatoes, and herbs.","Savory, fluffy, mildly spicy.","Name: Masala Egg Bhurji
+Ingredients: Eggs, onions, tomatoes, spices, herbs
+Description: Spiced scrambled eggs with onions, tomatoes, and herbs.
+Diet: Non-Veg
+Allergy: Eggs
+Course: Breakfast"
+Prawn Masala Fry,"Prawns, spices, onions, lemon, oil",Non-Veg,Main Course,Shellfish,"Prawns sautéed with onions, garlic, and red chili powder.","Spicy, garlicky, juicy.","Name: Prawn Masala Fry
+Ingredients: Prawns, spices, onions, lemon, oil
+Description: Prawns sautéed with onions, garlic, and red chili powder.
+Diet: Non-Veg
+Allergy: Shellfish
+Course: Main Course"
+Sour Fish Curry,"Fish, tamarind, tomatoes, spices",Non-Veg,Main Course,Fish,Fish cooked in a tangy tamarind and coconut-based gravy.,"Tangy, spicy, coconutty.","Name: Sour Fish Curry
+Ingredients: Fish, tamarind, tomatoes, spices
+Description: Fish cooked in a tangy tamarind and coconut-based gravy.
+Diet: Non-Veg
+Allergy: Fish
+Course: Main Course"
+Bombil Fry,"Bombay duck (Bombil), spices, lemon, oil",Non-Veg,Main Course,Fish,Crispy fried Bombay duck (fish) marinated in spices.,"Crunchy, salty, umami.","Name: Bombil Fry
+Ingredients: Bombay duck (Bombil), spices, lemon, oil
+Description: Crispy fried Bombay duck (fish) marinated in spices.
+Diet: Non-Veg
+Allergy: Fish
+Course: Main Course"
+Chili Crab,"Crab, chili sauce, garlic, ginger, tomatoes",Non-Veg,Main Course,Shellfish,Crab stir-fried in a sweet-spicy tomato-chili sauce.,"Sticky, fiery, umami.","Name: Chili Crab
+Ingredients: Crab, chili sauce, garlic, ginger, tomatoes
+Description: Crab stir-fried in a sweet-spicy tomato-chili sauce.
+Diet: Non-Veg
+Allergy: Shellfish
+Course: Main Course"
+Crab Xec Xec,"Crab, coconut, tamarind, garlic, spices",Non-Veg,Main Course,"Shellfish, Dairy",Goan crab curry cooked in roasted coconut and spices.,"Rich, coconutty, tangy.","Name: Crab Xec Xec
+Ingredients: Crab, coconut, tamarind, garlic, spices
+Description: Goan crab curry cooked in roasted coconut and spices.
+Diet: Non-Veg
+Allergy: Shellfish, Dairy
+Course: Main Course"
+Prawn Ghee Roast,"Prawns, ghee, red chili, spices",Non-Veg,Main Course,"Shellfish, Dairy",Mangalorean prawns roasted in ghee with fiery red chilies.,"Buttery, spicy, smoky.","Name: Prawn Ghee Roast
+Ingredients: Prawns, ghee, red chili, spices
+Description: Mangalorean prawns roasted in ghee with fiery red chilies.
+Diet: Non-Veg
+Allergy: Shellfish, Dairy
+Course: Main Course"
+Methi Machhli,"Fish, fenugreek leaves, spices, lemon",Non-Veg,Main Course,Fish,Fish cooked with fenugreek leaves and mustard oil.,"Earthy, pungent, savory.","Name: Methi Machhli
+Ingredients: Fish, fenugreek leaves, spices, lemon
+Description: Fish cooked with fenugreek leaves and mustard oil.
+Diet: Non-Veg
+Allergy: Fish
+Course: Main Course"
+Chicken Chettinad Pepper Fry,"Chicken, black pepper, Chettinad masala, curry leaves",Non-Veg,Main Course,,Tamil Nadu-style chicken roasted with black pepper and coconut.,"Fiery, aromatic, crispy.","Name: Chicken Chettinad Pepper Fry
+Ingredients: Chicken, black pepper, Chettinad masala, curry leaves
+Description: Tamil Nadu-style chicken roasted with black pepper and coconut.
+Diet: Non-Veg
+Allergy: nan
+Course: Main Course"
+Kerala Mutton Roast,"Mutton, spices, coconut oil, curry leaves",Non-Veg,Main Course,,"Slow-cooked mutton with coconut, spices, and curry leaves.","Spicy, coconutty, tender.","Name: Kerala Mutton Roast
+Ingredients: Mutton, spices, coconut oil, curry leaves
+Description: Slow-cooked mutton with coconut, spices, and curry leaves.
+Diet: Non-Veg
+Allergy: nan
+Course: Main Course"
+Szechuan Beef Stir Fry,"Beef, Szechuan sauce, bell peppers, onions",Non-Veg,Main Course,Gluten (if thickener used),"Beef tossed in Szechuan peppercorns, chili, and garlic.","Numbing, spicy, umami.","Name: Szechuan Beef Stir Fry
+Ingredients: Beef, Szechuan sauce, bell peppers, onions
+Description: Beef tossed in Szechuan peppercorns, chili, and garlic.
+Diet: Non-Veg
+Allergy: Gluten (if thickener used)
+Course: Main Course"
+Cajun Shrimp Pasta,"Shrimp, pasta, Cajun spices, tomatoes, cream",Non-Veg,Main Course,"Gluten, Dairy, Shellfish","Shrimp tossed in Cajun spices, garlic, and cream sauce.","Spicy, creamy, smoky.","Name: Cajun Shrimp Pasta
+Ingredients: Shrimp, pasta, Cajun spices, tomatoes, cream
+Description: Shrimp tossed in Cajun spices, garlic, and cream sauce.
+Diet: Non-Veg
+Allergy: Gluten, Dairy, Shellfish
+Course: Main Course"
+Harissa Lamb Stew,"Lamb, harissa, tomatoes, chickpeas, spices",Non-Veg,Main Course,,Slow-cooked lamb in spicy harissa paste with vegetables.,"Fiery, tender, smoky.","Name: Harissa Lamb Stew
+Ingredients: Lamb, harissa, tomatoes, chickpeas, spices
+Description: Slow-cooked lamb in spicy harissa paste with vegetables.
+Diet: Non-Veg
+Allergy: nan
+Course: Main Course"
+Fesenjan,"Chicken, pomegranate molasses, walnuts, onions, spices",Non-Veg,Main Course,"Nuts, Dairy",Persian stew of poultry in pomegranate-walnut sauce.,"Sweet-sour, nutty, rich.","Name: Fesenjan
+Ingredients: Chicken, pomegranate molasses, walnuts, onions, spices
+Description: Persian stew of poultry in pomegranate-walnut sauce.
+Diet: Non-Veg
+Allergy: Nuts, Dairy
+Course: Main Course"
+Zereshk Polo ba Morgh,"Chicken, rice, barberries, saffron, spices",Non-Veg,Main Course,Dairy,Persian saffron rice with barberries and chicken.,"Tangy, aromatic, buttery.","Name: Zereshk Polo ba Morgh
+Ingredients: Chicken, rice, barberries, saffron, spices
+Description: Persian saffron rice with barberries and chicken.
+Diet: Non-Veg
+Allergy: Dairy
+Course: Main Course"
+Chicken Tagine with Olives,"Chicken, olives, preserved lemons, tomatoes, spices",Non-Veg,Main Course,,"Moroccan chicken stew with olives, preserved lemons, and spices.","Citrusy, savory, aromatic.","Name: Chicken Tagine with Olives
+Ingredients: Chicken, olives, preserved lemons, tomatoes, spices
+Description: Moroccan chicken stew with olives, preserved lemons, and spices.
+Diet: Non-Veg
+Allergy: nan
+Course: Main Course"
+Harira,"Lentils, chickpeas, tomatoes, spices, lamb, herbs",Non-Veg,Soup,Legumes,Moroccan lentil and tomato soup with chickpeas and lamb.,"Hearty, spicy, comforting.","Name: Harira
+Ingredients: Lentils, chickpeas, tomatoes, spices, lamb, herbs
+Description: Moroccan lentil and tomato soup with chickpeas and lamb.
+Diet: Non-Veg
+Allergy: Legumes
+Course: Soup"
+Amatriciana Pasta,"Pasta, tomato, guanciale, pecorino, chili flakes",Non-Veg,Main Course,"Gluten, Dairy","Pasta with tomato sauce, guanciale (cured pork), and pecorino cheese.","Smoky, salty, tangy.","Name: Amatriciana Pasta
+Ingredients: Pasta, tomato, guanciale, pecorino, chili flakes
+Description: Pasta with tomato sauce, guanciale (cured pork), and pecorino cheese.
+Diet: Non-Veg
+Allergy: Gluten, Dairy
+Course: Main Course"
+Osso Buco,"Veal shanks, vegetables, white wine, broth, gremolata",Non-Veg,Main Course,,Italian braised veal shanks with gremolata (lemon-herb garnish).,"Tender, savory, citrusy.","Name: Osso Buco
+Ingredients: Veal shanks, vegetables, white wine, broth, gremolata
+Description: Italian braised veal shanks with gremolata (lemon-herb garnish).
+Diet: Non-Veg
+Allergy: nan
+Course: Main Course"
+Cevapcici,"Ground meat, onions, garlic, spices, served with flatbread",Non-Veg,Main Course,Gluten,"Balkan grilled minced meat sausages, served with ajvar (pepper relish).","Smoky, juicy, garlicky.","Name: Cevapcici
+Ingredients: Ground meat, onions, garlic, spices, served with flatbread
+Description: Balkan grilled minced meat sausages, served with ajvar (pepper relish).
+Diet: Non-Veg
+Allergy: Gluten
+Course: Main Course"
+Manti,"Dough, minced meat, onions, yogurt sauce, spices",Non-Veg,Main Course,"Gluten, Dairy","Turkish dumplings stuffed with spiced meat, served with yogurt.","Savory, tangy, spicy.","Name: Manti
+Ingredients: Dough, minced meat, onions, yogurt sauce, spices
+Description: Turkish dumplings stuffed with spiced meat, served with yogurt.
+Diet: Non-Veg
+Allergy: Gluten, Dairy
+Course: Main Course"
+Shakshuka,"Eggs, tomatoes, bell peppers, onions, spices",Non-Veg,Breakfast/Brunch,Eggs,North African eggs poached in spicy tomato-pepper sauce.,"Spicy, tangy, hearty.","Name: Shakshuka
+Ingredients: Eggs, tomatoes, bell peppers, onions, spices
+Description: North African eggs poached in spicy tomato-pepper sauce.
+Diet: Non-Veg
+Allergy: Eggs
+Course: Breakfast/Brunch"
+Sabich,"Pita, eggplant, hard-boiled eggs, tahini, amba, salad",Non-Veg,Snack,"Gluten, Eggs, Sesame","Israeli sandwich with fried eggplant, eggs, and tahini in pita.","Creamy, smoky, fresh.","Name: Sabich
+Ingredients: Pita, eggplant, hard-boiled eggs, tahini, amba, salad
+Description: Israeli sandwich with fried eggplant, eggs, and tahini in pita.
+Diet: Non-Veg
+Allergy: Gluten, Eggs, Sesame
+Course: Snack"
+Jambalaya,"Rice, chicken, sausage, shrimp, tomatoes, spices",Non-Veg,Main Course,"Shellfish, Gluten","Creole rice dish with meat, seafood, and vegetables.","Smoky, spicy, hearty.","Name: Jambalaya
+Ingredients: Rice, chicken, sausage, shrimp, tomatoes, spices
+Description: Creole rice dish with meat, seafood, and vegetables.
+Diet: Non-Veg
+Allergy: Shellfish, Gluten
+Course: Main Course"
+Shrimp Etouffee,"Shrimp, roux, tomatoes, bell peppers, celery, spices",Non-Veg,Main Course,"Shellfish, Gluten, Dairy",Cajun shrimp stew in a rich roux-based sauce.,"Spicy, buttery, umami.","Name: Shrimp Etouffee
+Ingredients: Shrimp, roux, tomatoes, bell peppers, celery, spices
+Description: Cajun shrimp stew in a rich roux-based sauce.
+Diet: Non-Veg
+Allergy: Shellfish, Gluten, Dairy
+Course: Main Course"
+Chicken Adobo,"Chicken, vinegar, soy sauce, garlic, bay leaves, peppercorns",Non-Veg,Main Course,"Soy, Gluten","Filipino chicken braised in vinegar, soy sauce, and garlic.","Tangy, savory, garlicky.","Name: Chicken Adobo
+Ingredients: Chicken, vinegar, soy sauce, garlic, bay leaves, peppercorns
+Description: Filipino chicken braised in vinegar, soy sauce, and garlic.
+Diet: Non-Veg
+Allergy: Soy, Gluten
+Course: Main Course"
+Lechon Kawali,"Pork, salt, pepper, oil",Non-Veg,Main Course,,Filipino crispy fried pork belly.,"Crunchy, fatty, savory.","Name: Lechon Kawali
+Ingredients: Pork, salt, pepper, oil
+Description: Filipino crispy fried pork belly.
+Diet: Non-Veg
+Allergy: nan
+Course: Main Course"
+Sinigang,"Tamarind, fish or pork, vegetables, chili, spices",Non-Veg,Main Course,,"A comforting, tangy, and savory Filipino soup known for its intense sourness from tamarind, balanced with umami-rich broth, vegetables, and tender meat or seafood.",Tom Yum Soup,"Name: Sinigang
+Ingredients: Tamarind, fish or pork, vegetables, chili, spices
+Description: A comforting, tangy, and savory Filipino soup known for its intense sourness from tamarind, balanced with umami-rich broth, vegetables, and tender meat or seafood.
+Diet: Non-Veg
+Allergy: nan
+Course: Main Course"
+Bicol Express,"Pork, coconut milk, chili, shrimp paste, spices",Non-Veg,Main Course,"Dairy (if coconut milk not vegan), Shellfish (if shrimp paste)","A fiery and creamy Filipino dish with a rich coconut milk base, bold heat from chilies, and a deep umami taste from shrimp paste, creating a harmonious blend of spice, creaminess, and savoriness.",Thai Green Curry (Spicy Version),"Name: Bicol Express
+Ingredients: Pork, coconut milk, chili, shrimp paste, spices
+Description: A fiery and creamy Filipino dish with a rich coconut milk base, bold heat from chilies, and a deep umami taste from shrimp paste, creating a harmonious blend of spice, creaminess, and savoriness.
+Diet: Non-Veg
+Allergy: Dairy (if coconut milk not vegan), Shellfish (if shrimp paste)
+Course: Main Course"
+Pancit Malabon,"Rice noodles, shrimp, squid, vegetables, sauce",Non-Veg,Main Course,"Shellfish, Gluten","A thick, rice noodle dish coated in a rich, shrimp-infused sauce with a slightly sweet, umami-forward taste, topped with hard-boiled eggs, seafood, and crunchy chicharrón.",Pad Thai (but creamier and seafood-heavy),"Name: Pancit Malabon
+Ingredients: Rice noodles, shrimp, squid, vegetables, sauce
+Description: A thick, rice noodle dish coated in a rich, shrimp-infused sauce with a slightly sweet, umami-forward taste, topped with hard-boiled eggs, seafood, and crunchy chicharrón.
+Diet: Non-Veg
+Allergy: Shellfish, Gluten
+Course: Main Course"
+Prawn Poora,"Prawns, spiced batter, deep-fried",Non-Veg,Snack,"Shellfish, Gluten","Deep-fried, crispy prawn fritters with a light, airy batter that holds subtle spice and a hint of sweetness, complementing the juicy seafood inside.",Japanese Tempura,"Name: Prawn Poora
+Ingredients: Prawns, spiced batter, deep-fried
+Description: Deep-fried, crispy prawn fritters with a light, airy batter that holds subtle spice and a hint of sweetness, complementing the juicy seafood inside.
+Diet: Non-Veg
+Allergy: Shellfish, Gluten
+Course: Snack"
+Pomegranate Molasses Glazed Chicken,"Chicken, pomegranate molasses, garlic, herbs, spices",Non-Veg,Main Course,,"A sweet-tart, sticky, and deeply flavorful chicken dish where juicy meat is coated in a luscious glaze made from reduced pomegranate juice, giving it a rich caramelized finish.",Honey Balsamic Glazed Chicken,"Name: Pomegranate Molasses Glazed Chicken
+Ingredients: Chicken, pomegranate molasses, garlic, herbs, spices
+Description: A sweet-tart, sticky, and deeply flavorful chicken dish where juicy meat is coated in a luscious glaze made from reduced pomegranate juice, giving it a rich caramelized finish.
+Diet: Non-Veg
+Allergy: nan
+Course: Main Course"
+Hyderabadi Dum Ka Murgh,"Chicken, yogurt, saffron, caramelized onions, aromatic spices",Non-Veg,Main Course,"Dairy, Nuts","A slow-cooked, aromatic, and intensely spiced chicken dish where yogurt-marinated meat is infused with saffron, caramelized onions, and garam masala, resulting in a luxurious, melt-in-the-mouth texture.",Mughlai Chicken Korma,"Name: Hyderabadi Dum Ka Murgh
+Ingredients: Chicken, yogurt, saffron, caramelized onions, aromatic spices
+Description: A slow-cooked, aromatic, and intensely spiced chicken dish where yogurt-marinated meat is infused with saffron, caramelized onions, and garam masala, resulting in a luxurious, melt-in-the-mouth texture.
+Diet: Non-Veg
+Allergy: Dairy, Nuts
+Course: Main Course"
+Kashmiri Yakhni,"Mutton, yogurt, fennel seeds, bay leaves, saffron",Non-Veg,Main Course,Dairy,"A delicate, mildly spiced yogurt-based mutton curry with subtle floral notes from fennel and saffron, giving it a velvety, aromatic broth with a perfect balance of richness and tang.",Greek Avgolemono Soup (but with meat),"Name: Kashmiri Yakhni
+Ingredients: Mutton, yogurt, fennel seeds, bay leaves, saffron
+Description: A delicate, mildly spiced yogurt-based mutton curry with subtle floral notes from fennel and saffron, giving it a velvety, aromatic broth with a perfect balance of richness and tang.
+Diet: Non-Veg
+Allergy: Dairy
+Course: Main Course"
+Chettinad Egg Curry,"Eggs, Chettinad spices, onions, tomatoes, coconut milk",Non-Veg,Main Course,Eggs,"A fiery, peppery, and fragrant curry with hard-boiled eggs simmered in a robust gravy of coconut, poppy seeds, and an array of bold South Indian spices.",Andhra Egg Curry,"Name: Chettinad Egg Curry
+Ingredients: Eggs, Chettinad spices, onions, tomatoes, coconut milk
+Description: A fiery, peppery, and fragrant curry with hard-boiled eggs simmered in a robust gravy of coconut, poppy seeds, and an array of bold South Indian spices.
+Diet: Non-Veg
+Allergy: Eggs
+Course: Main Course"
+Piri Piri Chicken,"Chicken, piri piri sauce, garlic, lemon, spices",Non-Veg,Main Course,,"A bold, smoky, and fiery grilled chicken dish marinated in a spicy-sour mix of African bird’s eye chilies, vinegar, garlic, and lemon, creating a mouthwatering heat.",Spicy Peri-Peri Wings,"Name: Piri Piri Chicken
+Ingredients: Chicken, piri piri sauce, garlic, lemon, spices
+Description: A bold, smoky, and fiery grilled chicken dish marinated in a spicy-sour mix of African bird’s eye chilies, vinegar, garlic, and lemon, creating a mouthwatering heat.
+Diet: Non-Veg
+Allergy: nan
+Course: Main Course"
+Jamaican Jerk Chicken,"Chicken, allspice, Scotch bonnet, thyme, ginger, garlic",Non-Veg,Main Course,,"A fiery, smoky, and slightly sweet Caribbean dish where chicken is marinated in a blend of allspice, scotch bonnet peppers, and citrus, then grilled for a perfect char.",Cajun Blackened Chicken,"Name: Jamaican Jerk Chicken
+Ingredients: Chicken, allspice, Scotch bonnet, thyme, ginger, garlic
+Description: A fiery, smoky, and slightly sweet Caribbean dish where chicken is marinated in a blend of allspice, scotch bonnet peppers, and citrus, then grilled for a perfect char.
+Diet: Non-Veg
+Allergy: nan
+Course: Main Course"
+Peruvian Lomo Saltado,"Beef, onions, tomatoes, soy sauce, vinegar, french fries",Non-Veg,Main Course,"Soy, Gluten","A fusion dish combining stir-fried beef with soy sauce, vinegar, tomatoes, onions, and crispy fries, creating an umami-rich, slightly tangy, and deeply satisfying flavor.",Beef Stir Fry with Chimichurri,"Name: Peruvian Lomo Saltado
+Ingredients: Beef, onions, tomatoes, soy sauce, vinegar, french fries
+Description: A fusion dish combining stir-fried beef with soy sauce, vinegar, tomatoes, onions, and crispy fries, creating an umami-rich, slightly tangy, and deeply satisfying flavor.
+Diet: Non-Veg
+Allergy: Soy, Gluten
+Course: Main Course"
+Argentinian Empanadas,"Flour, minced beef, onions, spices, olives",Non-Veg,Snack,Gluten,"Flaky, golden-brown pastry pockets filled with savory, spiced meat or cheese, delivering a warm, buttery, and mildly spicy bite.",Spanish Pastelillos,"Name: Argentinian Empanadas
+Ingredients: Flour, minced beef, onions, spices, olives
+Description: Flaky, golden-brown pastry pockets filled with savory, spiced meat or cheese, delivering a warm, buttery, and mildly spicy bite.
+Diet: Non-Veg
+Allergy: Gluten
+Course: Snack"
+Turkish Manti,"Dough, minced lamb, onions, yogurt sauce, mint",Non-Veg,Main Course,"Gluten, Dairy","Delicate, tiny dumplings stuffed with spiced meat, served with tangy yogurt and drizzled with a buttery, spicy tomato sauce, creating a rich and comforting dish.",Russian Pelmeni (with a spicy twist),"Name: Turkish Manti
+Ingredients: Dough, minced lamb, onions, yogurt sauce, mint
+Description: Delicate, tiny dumplings stuffed with spiced meat, served with tangy yogurt and drizzled with a buttery, spicy tomato sauce, creating a rich and comforting dish.
+Diet: Non-Veg
+Allergy: Gluten, Dairy
+Course: Main Course"
+Lebanese Kibbeh,"Bulgur, minced lamb, onions, pine nuts, spices",Non-Veg,Main Course,"Gluten, Nuts","Crispy on the outside, moist and spiced inside, this meat-filled bulgur croquette has a deep umami taste, with hints of cinnamon, pine nuts, and mint.",Falafel (but meat-based),"Name: Lebanese Kibbeh
+Ingredients: Bulgur, minced lamb, onions, pine nuts, spices
+Description: Crispy on the outside, moist and spiced inside, this meat-filled bulgur croquette has a deep umami taste, with hints of cinnamon, pine nuts, and mint.
+Diet: Non-Veg
+Allergy: Gluten, Nuts
+Course: Main Course"
+Italian Osso Buco,"Veal shanks, tomatoes, white wine, broth, gremolata",Non-Veg,Main Course,,"A slow-braised, fall-off-the-bone veal shank dish cooked with white wine, tomatoes, and aromatic herbs, resulting in a rich, buttery, and deeply savory sauce.",Braised Short Ribs,"Name: Italian Osso Buco
+Ingredients: Veal shanks, tomatoes, white wine, broth, gremolata
+Description: A slow-braised, fall-off-the-bone veal shank dish cooked with white wine, tomatoes, and aromatic herbs, resulting in a rich, buttery, and deeply savory sauce.
+Diet: Non-Veg
+Allergy: nan
+Course: Main Course"
+Italian Saltimbocca,"Veal, prosciutto, sage, white wine, butter",Non-Veg,Main Course,Dairy,"A delicate, savory dish featuring thinly pounded veal or chicken wrapped in prosciutto and sage, pan-seared in butter and white wine for a crispy, umami-packed bite.",Chicken Cordon Bleu,"Name: Italian Saltimbocca
+Ingredients: Veal, prosciutto, sage, white wine, butter
+Description: A delicate, savory dish featuring thinly pounded veal or chicken wrapped in prosciutto and sage, pan-seared in butter and white wine for a crispy, umami-packed bite.
+Diet: Non-Veg
+Allergy: Dairy
+Course: Main Course"
+French Coq au Vin,"Chicken, red wine, mushrooms, onions, garlic",Non-Veg,Main Course,,"A rustic, wine-braised chicken dish infused with the deep, earthy flavors of mushrooms, bacon, and herbs, creating a rich, complex broth.",Beef Bourguignon (but with chicken),"Name: French Coq au Vin
+Ingredients: Chicken, red wine, mushrooms, onions, garlic
+Description: A rustic, wine-braised chicken dish infused with the deep, earthy flavors of mushrooms, bacon, and herbs, creating a rich, complex broth.
+Diet: Non-Veg
+Allergy: nan
+Course: Main Course"
+Spanish Paella Marinera,"Rice, seafood mix (shrimp, mussels, clams), saffron, vegetables",Non-Veg,Main Course,Shellfish,"A fragrant, saffron-infused rice dish with a deep seafood essence, featuring shrimp, mussels, and squid, balanced with a smoky paprika and herbaceous freshness.",Seafood Jambalaya,"Name: Spanish Paella Marinera
+Ingredients: Rice, seafood mix (shrimp, mussels, clams), saffron, vegetables
+Description: A fragrant, saffron-infused rice dish with a deep seafood essence, featuring shrimp, mussels, and squid, balanced with a smoky paprika and herbaceous freshness.
+Diet: Non-Veg
+Allergy: Shellfish
+Course: Main Course"
+German Sauerbraten,"Beef, vinegar, spices, vegetables",Non-Veg,Main Course,,"A tangy, slow-marinated beef roast with a deeply savory-sour balance, enhanced by vinegar, warm spices, and a hint of sweetness, creating a tender, rich dish.",Pot Roast with Pickled Onions,"Name: German Sauerbraten
+Ingredients: Beef, vinegar, spices, vegetables
+Description: A tangy, slow-marinated beef roast with a deeply savory-sour balance, enhanced by vinegar, warm spices, and a hint of sweetness, creating a tender, rich dish.
+Diet: Non-Veg
+Allergy: nan
+Course: Main Course"
+British Fish and Chips,"White fish, batter, potatoes, tartar sauce",Non-Veg,Main Course,"Gluten, Fish, Dairy","Crispy fried fish served with chips (fries), often accompanied by malt vinegar, salty and comforting.",Beer-Battered Cod (similar crispy fish concept),"Name: British Fish and Chips
+Ingredients: White fish, batter, potatoes, tartar sauce
+Description: Crispy fried fish served with chips (fries), often accompanied by malt vinegar, salty and comforting.
+Diet: Non-Veg
+Allergy: Gluten, Fish, Dairy
+Course: Main Course"
+British Shepherd's Pie,"Lamb, mashed potatoes, vegetables, gravy",Non-Veg,Main Course,Dairy,"Hearty dish made with minced meat topped with mashed potatoes, savory and comforting.",Cottage Pie (similar layered dish concept),"Name: British Shepherd's Pie
+Ingredients: Lamb, mashed potatoes, vegetables, gravy
+Description: Hearty dish made with minced meat topped with mashed potatoes, savory and comforting.
+Diet: Non-Veg
+Allergy: Dairy
+Course: Main Course"
+American BBQ Ribs,"Pork ribs, BBQ sauce, spices",Non-Veg,Main Course,,"Slow-cooked pork ribs in a sweet and tangy BBQ sauce, tender and flavorful.",Pulled Pork (similar slow-cooked pork concept),"Name: American BBQ Ribs
+Ingredients: Pork ribs, BBQ sauce, spices
+Description: Slow-cooked pork ribs in a sweet and tangy BBQ sauce, tender and flavorful.
+Diet: Non-Veg
+Allergy: nan
+Course: Main Course"
+Mexican Tacos al Pastor,"Pork, pineapple, spices, tortillas, onions, cilantro",Non-Veg,Main Course,Gluten,"Tacos filled with marinated pork cooked on a vertical spit, flavorful and slightly spicy.",Gyro (similar spit-roasted meat concept),"Name: Mexican Tacos al Pastor
+Ingredients: Pork, pineapple, spices, tortillas, onions, cilantro
+Description: Tacos filled with marinated pork cooked on a vertical spit, flavorful and slightly spicy.
+Diet: Non-Veg
+Allergy: Gluten
+Course: Main Course"
+Mexican Enchiladas Verdes,"Tortillas, chicken, tomatillo salsa, cheese",Non-Veg,Main Course,"Gluten, Dairy","Tortillas filled with chicken or cheese, covered in a green tomatillo sauce, slightly spicy and savory.",Chicken Quesadillas (similar tortilla-based dish),"Name: Mexican Enchiladas Verdes
+Ingredients: Tortillas, chicken, tomatillo salsa, cheese
+Description: Tortillas filled with chicken or cheese, covered in a green tomatillo sauce, slightly spicy and savory.
+Diet: Non-Veg
+Allergy: Gluten, Dairy
+Course: Main Course"
+Brazilian Feijoada,"Black beans, pork, sausage, onions, spices",Non-Veg,Main Course,,"Hearty stew made with black beans and various meats, rich and savory.",Chili con Carne (similar hearty stew concept),"Name: Brazilian Feijoada
+Ingredients: Black beans, pork, sausage, onions, spices
+Description: Hearty stew made with black beans and various meats, rich and savory.
+Diet: Non-Veg
+Allergy: nan
+Course: Main Course"
+Brazilian Moqueca Baiana,"Fish, coconut milk, tomatoes, onions, cilantro",Non-Veg,Main Course,"Fish, Dairy","Fish stew made with coconut milk and spices, aromatic and slightly spicy.",Thai Fish Curry (similar coconut-based curry flavors),"Name: Brazilian Moqueca Baiana
+Ingredients: Fish, coconut milk, tomatoes, onions, cilantro
+Description: Fish stew made with coconut milk and spices, aromatic and slightly spicy.
+Diet: Non-Veg
+Allergy: Fish, Dairy
+Course: Main Course"
+Argentinian Choripán,"Chorizo, crusty bread, chimichurri sauce",Non-Veg,Snack,Gluten,"Grilled sausage served on a bun, often with chimichurri sauce, savory and slightly spicy.",Hot Dog (similar sausage in a bun concept),"Name: Argentinian Choripán
+Ingredients: Chorizo, crusty bread, chimichurri sauce
+Description: Grilled sausage served on a bun, often with chimichurri sauce, savory and slightly spicy.
+Diet: Non-Veg
+Allergy: Gluten
+Course: Snack"
+Argentinian Milanesa,"Breaded beef cutlet, lemon, herbs",Non-Veg,Main Course,"Gluten, Dairy, Eggs","Breaded and fried cutlet, often made with beef or chicken, crispy and savory.",Chicken Schnitzel (similar breaded and fried concept),"Name: Argentinian Milanesa
+Ingredients: Breaded beef cutlet, lemon, herbs
+Description: Breaded and fried cutlet, often made with beef or chicken, crispy and savory.
+Diet: Non-Veg
+Allergy: Gluten, Dairy, Eggs
+Course: Main Course"
+Iraqi Masgouf,"Grilled fish, olive oil, spices, lemon",Non-Veg,Main Course,Fish,"Grilled carp dish, often served with onions and spices, smoky and savory.",Grilled Salmon (similar grilled fish concept),"Name: Iraqi Masgouf
+Ingredients: Grilled fish, olive oil, spices, lemon
+Description: Grilled carp dish, often served with onions and spices, smoky and savory.
+Diet: Non-Veg
+Allergy: Fish
+Course: Main Course"
+Iranian Zereshk Polo,"Basmati rice, barberries, chicken, saffron, spices",Non-Veg,Main Course,Dairy,"Rice dish made with barberries and saffron, slightly sweet and aromatic.",Saffron Risotto (similar aromatic rice concept),"Name: Iranian Zereshk Polo
+Ingredients: Basmati rice, barberries, chicken, saffron, spices
+Description: Rice dish made with barberries and saffron, slightly sweet and aromatic.
+Diet: Non-Veg
+Allergy: Dairy
+Course: Main Course"
+Pakistani Nihari,"Beef shank, spices, ginger, garlic, bone marrow",Non-Veg,Main Course,,"Slow-cooked stew made with lamb or beef, rich and slightly spicy.",Beef Stew (similar slow-cooked meat concept),"Name: Pakistani Nihari
+Ingredients: Beef shank, spices, ginger, garlic, bone marrow
+Description: Slow-cooked stew made with lamb or beef, rich and slightly spicy.
+Diet: Non-Veg
+Allergy: nan
+Course: Main Course"
+Mongolian Beef,"Beef, soy sauce, ginger, garlic, scallions",Non-Veg,Main Course,"Soy, Gluten","Stir-fried beef dish made with soy sauce and vegetables, savory and slightly spicy.",Beef Stir-Fry (similar stir-fried beef concept),"Name: Mongolian Beef
+Ingredients: Beef, soy sauce, ginger, garlic, scallions
+Description: Stir-fried beef dish made with soy sauce and vegetables, savory and slightly spicy.
+Diet: Non-Veg
+Allergy: Soy, Gluten
+Course: Main Course"
+Chinese Kung Pao Chicken,"Chicken, peanuts, chili peppers, Sichuan peppercorns, soy sauce",Non-Veg,Main Course,"Nuts, Soy, Gluten","Spicy stir-fry made with chicken, peanuts, and chili peppers, bold and savory.",Szechuan Chicken (similar spicy stir-fry concept),"Name: Chinese Kung Pao Chicken
+Ingredients: Chicken, peanuts, chili peppers, Sichuan peppercorns, soy sauce
+Description: Spicy stir-fry made with chicken, peanuts, and chili peppers, bold and savory.
+Diet: Non-Veg
+Allergy: Nuts, Soy, Gluten
+Course: Main Course"
+Chinese Mapo Tofu,"Tofu, minced pork, doubanjiang, Sichuan peppercorns, garlic",Non-Veg,Main Course,"Soy, Gluten","Spicy tofu dish made with Szechuan peppercorns and chili oil, bold and savory.",Korean Kimchi Stew (similar spicy and savory flavors),"Name: Chinese Mapo Tofu
+Ingredients: Tofu, minced pork, doubanjiang, Sichuan peppercorns, garlic
+Description: Spicy tofu dish made with Szechuan peppercorns and chili oil, bold and savory.
+Diet: Non-Veg
+Allergy: Soy, Gluten
+Course: Main Course"
+Japanese Tonkatsu,"Pork cutlet, panko, cabbage, tonkatsu sauce",Non-Veg,Main Course,"Gluten, Dairy, Eggs","Breaded and fried pork cutlet, crispy and savory.",Chicken Schnitzel (similar breaded and fried concept),"Name: Japanese Tonkatsu
+Ingredients: Pork cutlet, panko, cabbage, tonkatsu sauce
+Description: Breaded and fried pork cutlet, crispy and savory.
+Diet: Non-Veg
+Allergy: Gluten, Dairy, Eggs
+Course: Main Course"
+Vietnamese Banh Mi,"Baguette, pickled vegetables, pork, cilantro, chili sauce",Non-Veg,Main Course,Gluten,"Sandwich made with a crispy baguette, pickled vegetables, and various meats, fresh and savory.",Cuban Sandwich (similar sandwich concept),"Name: Vietnamese Banh Mi
+Ingredients: Baguette, pickled vegetables, pork, cilantro, chili sauce
+Description: Sandwich made with a crispy baguette, pickled vegetables, and various meats, fresh and savory.
+Diet: Non-Veg
+Allergy: Gluten
+Course: Main Course"
+Thai Tom Kha Gai,"Chicken, coconut milk, galangal, lemongrass, kaffir lime leaves",Non-Veg,Main Course,,"Coconut-based soup made with chicken and lemongrass, aromatic and slightly spicy.",Thai Coconut Curry (similar coconut-based flavors),"Name: Thai Tom Kha Gai
+Ingredients: Chicken, coconut milk, galangal, lemongrass, kaffir lime leaves
+Description: Coconut-based soup made with chicken and lemongrass, aromatic and slightly spicy.
+Diet: Non-Veg
+Allergy: nan
+Course: Main Course"
+Thai Massaman Curry,"Beef, coconut milk, potatoes, peanuts, spices",Non-Veg,Main Course,Nuts,"Rich and slightly sweet curry made with beef or chicken, aromatic and slightly spicy.",Indian Butter Chicken (similar rich curry flavors),"Name: Thai Massaman Curry
+Ingredients: Beef, coconut milk, potatoes, peanuts, spices
+Description: Rich and slightly sweet curry made with beef or chicken, aromatic and slightly spicy.
+Diet: Non-Veg
+Allergy: Nuts
+Course: Main Course"
+Australian Meat Pie,"Ground beef, pastry, gravy, onions",Non-Veg,Main Course,Gluten,"Hearty pastry filled with minced meat and gravy, savory and comforting.",Shepherd's Pie (similar savory pastry concept),"Name: Australian Meat Pie
+Ingredients: Ground beef, pastry, gravy, onions
+Description: Hearty pastry filled with minced meat and gravy, savory and comforting.
+Diet: Non-Veg
+Allergy: Gluten
+Course: Main Course"
+Meen Pollichathu,"Pomfret fish, banana leaf, spices, coconut oil, lemon",Non-Veg,Main Course,Fish,"Fish cooked in a spicy coconut-based sauce, wrapped in banana leaves, aromatic and slightly spicy.",Thai Fish Curry (similar coconut-based curry flavors),"Name: Meen Pollichathu
+Ingredients: Pomfret fish, banana leaf, spices, coconut oil, lemon
+Description: Fish cooked in a spicy coconut-based sauce, wrapped in banana leaves, aromatic and slightly spicy.
+Diet: Non-Veg
+Allergy: Fish
+Course: Main Course"
+Tandoori Pomfret,"Pomfret, yogurt, tandoori masala, lemon, spices",Non-Veg,Main Course,"Fish, Dairy","Indian dish made with fish marinated in spices and yogurt, then grilled in a tandoor, smoky and savory.",Tandoori Chicken (similar grilled concept),"Name: Tandoori Pomfret
+Ingredients: Pomfret, yogurt, tandoori masala, lemon, spices
+Description: Indian dish made with fish marinated in spices and yogurt, then grilled in a tandoor, smoky and savory.
+Diet: Non-Veg
+Allergy: Fish, Dairy
+Course: Main Course"
+Prawn Pulusu,"Prawns, tamarind, tomatoes, curry leaves, spices",Non-Veg,Main Course,Shellfish,"A tangy, spicy, and slightly sweet Andhra-style prawn curry cooked with tamarind, onions, and chilies, balancing heat with a deep umami richness.",Goan Prawn Curry,"Name: Prawn Pulusu
+Ingredients: Prawns, tamarind, tomatoes, curry leaves, spices
+Description: A tangy, spicy, and slightly sweet Andhra-style prawn curry cooked with tamarind, onions, and chilies, balancing heat with a deep umami richness.
+Diet: Non-Veg
+Allergy: Shellfish
+Course: Main Course"
+Tamil Egg Curry,"Eggs, tomatoes, onions, tamarind, spices, coconut milk",Non-Veg,Main Course,"Eggs, Dairy","A fiery, aromatic egg curry with a coconut-based gravy infused with South Indian spices, offering a balance of tang, spice, and creaminess.",Kerala Egg Roast,"Name: Tamil Egg Curry
+Ingredients: Eggs, tomatoes, onions, tamarind, spices, coconut milk
+Description: A fiery, aromatic egg curry with a coconut-based gravy infused with South Indian spices, offering a balance of tang, spice, and creaminess.
+Diet: Non-Veg
+Allergy: Eggs, Dairy
+Course: Main Course"
+Tandoori Chicken Salad,"Tandoori chicken, mixed greens, cucumbers, tomatoes, yogurt dressing",Non-Veg,Main Course,"Dairy, Gluten","A smoky, charred, and mildly spiced grilled chicken salad with creamy yogurt dressing and crunchy vegetables, balancing freshness with spice.",Greek Chicken Gyro Salad,"Name: Tandoori Chicken Salad
+Ingredients: Tandoori chicken, mixed greens, cucumbers, tomatoes, yogurt dressing
+Description: A smoky, charred, and mildly spiced grilled chicken salad with creamy yogurt dressing and crunchy vegetables, balancing freshness with spice.
+Diet: Non-Veg
+Allergy: Dairy, Gluten
+Course: Main Course"
+Tandoori Shrimp Skewers,"Shrimp, yogurt, tandoori masala, lemon juice, spices",Non-Veg,Appetizer,"Shellfish, Dairy","Juicy, smoky, and slightly tangy shrimp marinated in a yogurt-based spice mix, then grilled for a deliciously charred flavor.",Cajun Grilled Shrimp,"Name: Tandoori Shrimp Skewers
+Ingredients: Shrimp, yogurt, tandoori masala, lemon juice, spices
+Description: Juicy, smoky, and slightly tangy shrimp marinated in a yogurt-based spice mix, then grilled for a deliciously charred flavor.
+Diet: Non-Veg
+Allergy: Shellfish, Dairy
+Course: Appetizer"
+Chemmeen Curry,"Prawns, coconut milk, tomatoes, spices, curry leaves",Non-Veg,Main Course,"Shellfish, Dairy","A fiery, tangy, and coconutty prawn curry from Kerala, where fresh seafood is enhanced with tamarind, curry leaves, and mustard seeds.",Thai Red Curry with Shrimp,"Name: Chemmeen Curry
+Ingredients: Prawns, coconut milk, tomatoes, spices, curry leaves
+Description: A fiery, tangy, and coconutty prawn curry from Kerala, where fresh seafood is enhanced with tamarind, curry leaves, and mustard seeds.
+Diet: Non-Veg
+Allergy: Shellfish, Dairy
+Course: Main Course"
+Anda Bhurji,"Eggs, onions, tomatoes, green chilies, spices",Non-Veg,Breakfast,Eggs,"A spicy, buttery Indian-style scrambled egg dish with caramelized onions, tomatoes, and green chilies, offering a rich, umami-packed bite.",Mexican Huevos a la Mexicana,"Name: Anda Bhurji
+Ingredients: Eggs, onions, tomatoes, green chilies, spices
+Description: A spicy, buttery Indian-style scrambled egg dish with caramelized onions, tomatoes, and green chilies, offering a rich, umami-packed bite.
+Diet: Non-Veg
+Allergy: Eggs
+Course: Breakfast"
+Dum Pukht Biryani,"Basmati rice, marinated meat, saffron, spices, yogurt",Non-Veg,Main Course,"Dairy, Gluten","A rich, slow-cooked biryani with fragrant basmati rice, marinated meat, saffron, and caramelized onions, delivering deep, smoky, and aromatic flavors.",Hyderabadi Biryani,"Name: Dum Pukht Biryani
+Ingredients: Basmati rice, marinated meat, saffron, spices, yogurt
+Description: A rich, slow-cooked biryani with fragrant basmati rice, marinated meat, saffron, and caramelized onions, delivering deep, smoky, and aromatic flavors.
+Diet: Non-Veg
+Allergy: Dairy, Gluten
+Course: Main Course"
+Lucknowi Biryani,"Basmati rice, marinated chicken, spices, yogurt, saffron",Non-Veg,Main Course,"Dairy, Gluten","A delicately spiced, fragrant biryani with tender, slow-cooked meat, saffron-infused rice, and mild flavors compared to its spicier counterparts.",Awadhi Biryani,"Name: Lucknowi Biryani
+Ingredients: Basmati rice, marinated chicken, spices, yogurt, saffron
+Description: A delicately spiced, fragrant biryani with tender, slow-cooked meat, saffron-infused rice, and mild flavors compared to its spicier counterparts.
+Diet: Non-Veg
+Allergy: Dairy, Gluten
+Course: Main Course"
+Nadan Kozhi Varutha Curry,"Chicken, curry leaves, turmeric, red chili powder, coconut oil",Non-Veg,Main Course,,Kerala-style chicken curry with roasted coconut and spices.,"Fiery, coconutty, aromatic.","Name: Nadan Kozhi Varutha Curry
+Ingredients: Chicken, curry leaves, turmeric, red chili powder, coconut oil
+Description: Kerala-style chicken curry with roasted coconut and spices.
+Diet: Non-Veg
+Allergy: nan
+Course: Main Course"
+Reshmi Chicken,"Chicken, yogurt, cream, saffron, ginger, garlic, mild spices",Non-Veg,Main Course,Dairy,Creamy chicken curry with cashew and poppy seed paste.,"Rich, mild, velvety.","Name: Reshmi Chicken
+Ingredients: Chicken, yogurt, cream, saffron, ginger, garlic, mild spices
+Description: Creamy chicken curry with cashew and poppy seed paste.
+Diet: Non-Veg
+Allergy: Dairy
+Course: Main Course"
+Malabar Egg Curry,"Eggs, coconut milk, tomatoes, green chilies, mustard seeds",Non-Veg,Main Course,"Eggs, Dairy",Kerala-style egg curry in coconut milk gravy.,"Creamy, tangy, mildly spicy.","Name: Malabar Egg Curry
+Ingredients: Eggs, coconut milk, tomatoes, green chilies, mustard seeds
+Description: Kerala-style egg curry in coconut milk gravy.
+Diet: Non-Veg
+Allergy: Eggs, Dairy
+Course: Main Course"
+Lamb Boti Kebab,"Lamb, yogurt, ginger, garlic, lemon, spices",Non-Veg,Main Course,Dairy,Marinated lamb chunks grilled on skewers.,"Juicy, smoky, spicy.","Name: Lamb Boti Kebab
+Ingredients: Lamb, yogurt, ginger, garlic, lemon, spices
+Description: Marinated lamb chunks grilled on skewers.
+Diet: Non-Veg
+Allergy: Dairy
+Course: Main Course"
+Prawn Pakora,"Prawns, chickpea flour, red chili, turmeric, salt, water, oil",Non-Veg,Snack,"Shellfish, Gluten",Prawns coated in spiced chickpea batter and fried.,"Crispy, spicy, juicy.","Name: Prawn Pakora
+Ingredients: Prawns, chickpea flour, red chili, turmeric, salt, water, oil
+Description: Prawns coated in spiced chickpea batter and fried.
+Diet: Non-Veg
+Allergy: Shellfish, Gluten
+Course: Snack"
+Bengali Ilish Bhapa,"Hilsa fish, mustard paste, yogurt, green chilies, ginger",Non-Veg,Main Course,"Dairy, Fish",Steamed hilsa fish in mustard and coconut gravy.,"Pungent, creamy, spicy.","Name: Bengali Ilish Bhapa
+Ingredients: Hilsa fish, mustard paste, yogurt, green chilies, ginger
+Description: Steamed hilsa fish in mustard and coconut gravy.
+Diet: Non-Veg
+Allergy: Dairy, Fish
+Course: Main Course"
+Bhetki Paturi,"Bhetki fish, mustard, coconut, green chilies, wrapped in banana leaf",Non-Veg,Main Course,Fish,"Fish marinated in mustard paste, wrapped in banana leaf, and steamed.","Smoky, tangy, tender.","Name: Bhetki Paturi
+Ingredients: Bhetki fish, mustard, coconut, green chilies, wrapped in banana leaf
+Description: Fish marinated in mustard paste, wrapped in banana leaf, and steamed.
+Diet: Non-Veg
+Allergy: Fish
+Course: Main Course"
+Achari Chicken,"Chicken, pickle spices (mustard, fenugreek, red chili), yogurt, lemon",Non-Veg,Main Course,Dairy,"Chicken cooked with pickling spices (mustard, fennel, fenugreek).","Tangy, spicy, aromatic.","Name: Achari Chicken
+Ingredients: Chicken, pickle spices (mustard, fenugreek, red chili), yogurt, lemon
+Description: Chicken cooked with pickling spices (mustard, fennel, fenugreek).
+Diet: Non-Veg
+Allergy: Dairy
+Course: Main Course"
+Parsi Sali Boti,"Pork, Parsi spices, ginger, garlic, crisp potato strands (sali), lemon juice",Non-Veg,Main Course,,Parsi mutton curry with potatoes and dried apricots.,"Sweet-savory, tangy, rich.","Name: Parsi Sali Boti
+Ingredients: Pork, Parsi spices, ginger, garlic, crisp potato strands (sali), lemon juice
+Description: Parsi mutton curry with potatoes and dried apricots.
+Diet: Non-Veg
+Allergy: nan
+Course: Main Course"
+Parsi Patra Ni Machhi,"Fish, mint-coriander paste, green chilies, wrapped in banana leaf, steamed",Non-Veg,Main Course,Fish,Fish steamed in banana leaves with chutney.,"Tangy, spicy, aromatic.","Name: Parsi Patra Ni Machhi
+Ingredients: Fish, mint-coriander paste, green chilies, wrapped in banana leaf, steamed
+Description: Fish steamed in banana leaves with chutney.
+Diet: Non-Veg
+Allergy: Fish
+Course: Main Course"
+Chicken Shorba,"Chicken, ginger, garlic, aromatic spices, herbs, light broth",Non-Veg,Soup,,Spiced chicken soup with herbs and lemon.,"Warm, tangy, aromatic.","Name: Chicken Shorba
+Ingredients: Chicken, ginger, garlic, aromatic spices, herbs, light broth
+Description: Spiced chicken soup with herbs and lemon.
+Diet: Non-Veg
+Allergy: nan
+Course: Soup"
+Tandoori Fish Tikka,"Fish fillets, yogurt, tandoori masala, lemon juice, ginger, garlic",Non-Veg,Main Course,"Dairy, Fish","Tandoori Fish Tikka is a North Indian dish made by marinating fish in yogurt and spices, then grilling it in a tandoor oven. It has a smoky flavor and a tender texture, often served with naan or rice. It's similar to Grilled Salmon in terms of its smoky, grilled flavor.","Grilled Salmon, Fish and Chips","Name: Tandoori Fish Tikka
+Ingredients: Fish fillets, yogurt, tandoori masala, lemon juice, ginger, garlic
+Description: Tandoori Fish Tikka is a North Indian dish made by marinating fish in yogurt and spices, then grilling it in a tandoor oven. It has a smoky flavor and a tender texture, often served with naan or rice. It's similar to Grilled Salmon in terms of its smoky, grilled flavor.
+Diet: Non-Veg
+Allergy: Dairy, Fish
+Course: Main Course"
+Jaggery Coffee,"Brewed coffee, jaggery syrup, milk (optional)",Non-Veg,Beverage,Dairy (if milk used),"A bold and robust coffee with deep caramel-like sweetness from jaggery, reducing bitterness while adding complexity.",Vietnamese Coffee (without condensed milk),"Name: Jaggery Coffee
+Ingredients: Brewed coffee, jaggery syrup, milk (optional)
+Description: A bold and robust coffee with deep caramel-like sweetness from jaggery, reducing bitterness while adding complexity.
+Diet: Non-Veg
+Allergy: Dairy (if milk used)
+Course: Beverage"
+Spaghetti Carbonara,"Spaghetti, eggs, pancetta, Pecorino Romano, black pepper",Non-Veg,Main Course,"Eggs, Dairy, Gluten","A creamy, rich pasta dish with smoky pancetta, eggs, and Parmesan cheese, offering a balance of saltiness and umami.",Cacio e Pepe,"Name: Spaghetti Carbonara
+Ingredients: Spaghetti, eggs, pancetta, Pecorino Romano, black pepper
+Description: A creamy, rich pasta dish with smoky pancetta, eggs, and Parmesan cheese, offering a balance of saltiness and umami.
+Diet: Non-Veg
+Allergy: Eggs, Dairy, Gluten
+Course: Main Course"
+Spaghetti Bolognese,"Spaghetti, ground beef, tomatoes, onions, garlic, carrots, celery, red wine",Non-Veg,Main Course,Gluten,"A hearty, meaty pasta dish with a slow-cooked tomato-based sauce enriched with ground beef, red wine, and Italian herbs.",Ragù alla Napoletana,"Name: Spaghetti Bolognese
+Ingredients: Spaghetti, ground beef, tomatoes, onions, garlic, carrots, celery, red wine
+Description: A hearty, meaty pasta dish with a slow-cooked tomato-based sauce enriched with ground beef, red wine, and Italian herbs.
+Diet: Non-Veg
+Allergy: Gluten
+Course: Main Course"
+Lasagna alla Bolognese,"Lasagna sheets, ground beef, Bolognese sauce, béchamel, Parmesan",Non-Veg,Main Course,"Dairy, Gluten","A layered pasta dish with a rich, meaty, and tomato-infused Bolognese sauce, combined with creamy béchamel and melted cheese.",Moussaka,"Name: Lasagna alla Bolognese
+Ingredients: Lasagna sheets, ground beef, Bolognese sauce, béchamel, Parmesan
+Description: A layered pasta dish with a rich, meaty, and tomato-infused Bolognese sauce, combined with creamy béchamel and melted cheese.
+Diet: Non-Veg
+Allergy: Dairy, Gluten
+Course: Main Course"
+Tagliatelle al Ragù,"Tagliatelle, ground beef, tomato sauce, onions, carrots, celery, red wine",Non-Veg,Main Course,Gluten,"A thick, ribbon-like pasta coated in a rich, slow-cooked meat sauce with deep, savory flavors from beef and tomatoes.",Pappardelle al Cinghiale,"Name: Tagliatelle al Ragù
+Ingredients: Tagliatelle, ground beef, tomato sauce, onions, carrots, celery, red wine
+Description: A thick, ribbon-like pasta coated in a rich, slow-cooked meat sauce with deep, savory flavors from beef and tomatoes.
+Diet: Non-Veg
+Allergy: Gluten
+Course: Main Course"
+Bucatini all'Amatriciana,"Bucatini, guanciale, tomatoes, pecorino cheese, red chili flakes",Non-Veg,Main Course,"Dairy, Gluten","A slightly spicy, tangy, and savory pasta dish made with guanciale (pork cheek), tomatoes, and Pecorino Romano cheese.",Penne all’Arrabbiata (with pork),"Name: Bucatini all'Amatriciana
+Ingredients: Bucatini, guanciale, tomatoes, pecorino cheese, red chili flakes
+Description: A slightly spicy, tangy, and savory pasta dish made with guanciale (pork cheek), tomatoes, and Pecorino Romano cheese.
+Diet: Non-Veg
+Allergy: Dairy, Gluten
+Course: Main Course"
+Pappardelle al Cinghiale,"Pappardelle, wild boar ragù, tomatoes, red wine, herbs",Non-Veg,Main Course,Gluten,"A gamey, hearty wild boar ragu pasta with deep, rich flavors from slow-cooked meat and red wine.",Venison Ragù Pasta,"Name: Pappardelle al Cinghiale
+Ingredients: Pappardelle, wild boar ragù, tomatoes, red wine, herbs
+Description: A gamey, hearty wild boar ragu pasta with deep, rich flavors from slow-cooked meat and red wine.
+Diet: Non-Veg
+Allergy: Gluten
+Course: Main Course"
+Chettinad Mutton Curry,"Mutton, Chettinad masala, tomatoes, onions, coconut",Non-Veg,Main Course,,"A fiery South Indian curry made with mutton, black peppercorns, coconut, and roasted spices. Slow-cooked to tender perfection, it’s known for its bold, aromatic flavors and thick, gravy-like consistency.","Goan vindaloo (spicy, coconutty)","Name: Chettinad Mutton Curry
+Ingredients: Mutton, Chettinad masala, tomatoes, onions, coconut
+Description: A fiery South Indian curry made with mutton, black peppercorns, coconut, and roasted spices. Slow-cooked to tender perfection, it’s known for its bold, aromatic flavors and thick, gravy-like consistency.
+Diet: Non-Veg
+Allergy: nan
+Course: Main Course"
+Keema Samosa,"Samosa pastry, minced meat, onions, spices, peas",Non-Veg,Snack,Gluten,"Triangular pastry filled with spiced minced meat (keema), peas, and onions. Crispy, golden, and deeply savory, often served with tamarind chutney.","Empanadas (meaty, flaky)","Name: Keema Samosa
+Ingredients: Samosa pastry, minced meat, onions, spices, peas
+Description: Triangular pastry filled with spiced minced meat (keema), peas, and onions. Crispy, golden, and deeply savory, often served with tamarind chutney.
+Diet: Non-Veg
+Allergy: Gluten
+Course: Snack"
+Pindi Kabab,"Minced meat, spices, raw papaya, ginger, garlic",Non-Veg,Appetizer,,"Spicy, tender mutton kebabs from Rawalpindi, marinated in yogurt, ginger-garlic paste, and garam masala. Grilled to smoky perfection and served with naan.","Galouti kebab (juicy, aromatic)","Name: Pindi Kabab
+Ingredients: Minced meat, spices, raw papaya, ginger, garlic
+Description: Spicy, tender mutton kebabs from Rawalpindi, marinated in yogurt, ginger-garlic paste, and garam masala. Grilled to smoky perfection and served with naan.
+Diet: Non-Veg
+Allergy: nan
+Course: Appetizer"
+Mutton Masala Curry,"Mutton, onions, tomatoes, ginger, garlic, spices, coriander",Non-Veg,Main Course,,"Slow-cooked mutton in a thick gravy of onions, tomatoes, and roasted spice powders like coriander and red chili. Rich and aromatic, often paired with steamed rice or roti.","Lamb stew (hearty, spiced)","Name: Mutton Masala Curry
+Ingredients: Mutton, onions, tomatoes, ginger, garlic, spices, coriander
+Description: Slow-cooked mutton in a thick gravy of onions, tomatoes, and roasted spice powders like coriander and red chili. Rich and aromatic, often paired with steamed rice or roti.
+Diet: Non-Veg
+Allergy: nan
+Course: Main Course"
+Ambur Mutton Biryani,"Basmati rice, mutton, yogurt, saffron, biryani masala, onions, ginger, garlic",Non-Veg,Main Course,"Dairy, Gluten","A Tamil Nadu-style biryani with small-grain rice, tender mutton, and a distinct blend of spices. Less oily than Hyderabadi biryani, with a focus on subtle flavors.","Thalassery biryani (fragrant, light)","Name: Ambur Mutton Biryani
+Ingredients: Basmati rice, mutton, yogurt, saffron, biryani masala, onions, ginger, garlic
+Description: A Tamil Nadu-style biryani with small-grain rice, tender mutton, and a distinct blend of spices. Less oily than Hyderabadi biryani, with a focus on subtle flavors.
+Diet: Non-Veg
+Allergy: Dairy, Gluten
+Course: Main Course"
+Kashmiri Rogan Josh,"Lamb, Kashmiri red chilies, yogurt, onions, garlic, ginger, assorted spices",Non-Veg,Main Course,Dairy (if yogurt used),"Aromatic lamb curry from Kashmir, cooked with yogurt, fennel, and Kashmiri chilies. Deep red in color, rich in flavor, and mildly spicy.","Persian lamb stew (fragrant, tender)","Name: Kashmiri Rogan Josh
+Ingredients: Lamb, Kashmiri red chilies, yogurt, onions, garlic, ginger, assorted spices
+Description: Aromatic lamb curry from Kashmir, cooked with yogurt, fennel, and Kashmiri chilies. Deep red in color, rich in flavor, and mildly spicy.
+Diet: Non-Veg
+Allergy: Dairy (if yogurt used)
+Course: Main Course"
+Chha Gosht,"Lamb, yogurt, ginger, garlic, saffron, and traditional Kashmiri spices",Non-Veg,Main Course,Dairy,"A Himachali mutton curry cooked in a yogurt-based gravy with coriander and cardamom. Earthy and mildly tangy, often paired with steamed rice.","Dahi mutton (yogurt-based, spiced)","Name: Chha Gosht
+Ingredients: Lamb, yogurt, ginger, garlic, saffron, and traditional Kashmiri spices
+Description: A Himachali mutton curry cooked in a yogurt-based gravy with coriander and cardamom. Earthy and mildly tangy, often paired with steamed rice.
+Diet: Non-Veg
+Allergy: Dairy
+Course: Main Course"
+Mutton Qorma (Hyderabadi style),"Mutton, yogurt, onions, cashews, and a blend of aromatic spices",Non-Veg,Main Course,"Dairy, Nuts","A rich, slow-cooked mutton curry with caramelized onions, yogurt, and saffron. Luxuriously creamy and aromatic, a specialty of Hyderabadi cuisine.","Mughlai korma (decadent, saffron-infused)","Name: Mutton Qorma (Hyderabadi style)
+Ingredients: Mutton, yogurt, onions, cashews, and a blend of aromatic spices
+Description: A rich, slow-cooked mutton curry with caramelized onions, yogurt, and saffron. Luxuriously creamy and aromatic, a specialty of Hyderabadi cuisine.
+Diet: Non-Veg
+Allergy: Dairy, Nuts
+Course: Main Course"
+Ullu Kabab,"Minced lamb, raw papaya, spices, egg, ginger, and garlic",Non-Veg,Appetizer,"Eggs, Gluten","Minced meat kebabs from Kashmir, flavored with spices like fennel and ginger. Juicy and smoky, traditionally cooked in a clay oven.","Seekh kebab (spiced, tender)","Name: Ullu Kabab
+Ingredients: Minced lamb, raw papaya, spices, egg, ginger, and garlic
+Description: Minced meat kebabs from Kashmir, flavored with spices like fennel and ginger. Juicy and smoky, traditionally cooked in a clay oven.
+Diet: Non-Veg
+Allergy: Eggs, Gluten
+Course: Appetizer"
+Nargisi Kofta,"Minced meat, hard-boiled egg, spices, and breadcrumbs",Non-Veg,Main Course,"Gluten, Eggs","Boiled eggs wrapped in spiced minced meat, fried, and served in a creamy gravy. A Mughlai delicacy with rich, layered flavors.","Scotch eggs (meaty, saucy)","Name: Nargisi Kofta
+Ingredients: Minced meat, hard-boiled egg, spices, and breadcrumbs
+Description: Boiled eggs wrapped in spiced minced meat, fried, and served in a creamy gravy. A Mughlai delicacy with rich, layered flavors.
+Diet: Non-Veg
+Allergy: Gluten, Eggs
+Course: Main Course"
+Rajasthani Safed Maas,"Mutton, yogurt, ginger, garlic, and mild Rajasthani spices",Non-Veg,Main Course,Dairy,"A royal Rajasthani mutton curry cooked in a white gravy of yogurt, cashews, and mild spices. Creamy, aromatic, and mildly spiced.","Korma (velvety, nutty)","Name: Rajasthani Safed Maas
+Ingredients: Mutton, yogurt, ginger, garlic, and mild Rajasthani spices
+Description: A royal Rajasthani mutton curry cooked in a white gravy of yogurt, cashews, and mild spices. Creamy, aromatic, and mildly spiced.
+Diet: Non-Veg
+Allergy: Dairy
+Course: Main Course"
+Goan Chicken Xacuti,"Chicken, roasted coconut, poppy seeds, spices, and vinegar",Non-Veg,Main Course,,"A Goan chicken curry with roasted coconut, poppy seeds, and Kashmiri chilies. Rich, complex, and slightly sweet-spicy, reflecting Portuguese influences.","Thai red curry (coconutty, fiery)","Name: Goan Chicken Xacuti
+Ingredients: Chicken, roasted coconut, poppy seeds, spices, and vinegar
+Description: A Goan chicken curry with roasted coconut, poppy seeds, and Kashmiri chilies. Rich, complex, and slightly sweet-spicy, reflecting Portuguese influences.
+Diet: Non-Veg
+Allergy: nan
+Course: Main Course"
+Prawn Sukka,"Prawns, grated coconut, red chili, curry leaves, and tamarind",Non-Veg,Main Course,"Shellfish, Coconut","Coastal Karnataka dish of prawns cooked in a dry coconut-chili masala. Spicy, coconutty, and bursting with seafood flavor.","Kerala meen varuthathu (fiery, dry)","Name: Prawn Sukka
+Ingredients: Prawns, grated coconut, red chili, curry leaves, and tamarind
+Description: Coastal Karnataka dish of prawns cooked in a dry coconut-chili masala. Spicy, coconutty, and bursting with seafood flavor.
+Diet: Non-Veg
+Allergy: Shellfish, Coconut
+Course: Main Course"
+Karnataka Mutton Ghee Roast,"Mutton, ghee, red chili, black pepper, ginger, and garlic",Non-Veg,Main Course,,"Tender mutton pieces roasted in ghee with fiery red chili paste, garlic, and spices. A Mangalorean specialty with bold, smoky flavors.","Andhra mutton fry (spicy, crispy)","Name: Karnataka Mutton Ghee Roast
+Ingredients: Mutton, ghee, red chili, black pepper, ginger, and garlic
+Description: Tender mutton pieces roasted in ghee with fiery red chili paste, garlic, and spices. A Mangalorean specialty with bold, smoky flavors.
+Diet: Non-Veg
+Allergy: nan
+Course: Main Course"
+Chicken Dhaba Fry,"Chicken, red chili powder, ginger, garlic, mustard oil, and spices",Non-Veg,Main Course,,"Punjabi-style chicken marinated in yogurt and spices, shallow-fried until crispy. Rustic, bold, and packed with garlic-ginger flavors.","Tandoori chicken (charred, tangy)","Name: Chicken Dhaba Fry
+Ingredients: Chicken, red chili powder, ginger, garlic, mustard oil, and spices
+Description: Punjabi-style chicken marinated in yogurt and spices, shallow-fried until crispy. Rustic, bold, and packed with garlic-ginger flavors.
+Diet: Non-Veg
+Allergy: nan
+Course: Main Course"
+Prawn Gassi,"Prawns, coconut milk, tamarind, red chili, and traditional Goan spices",Non-Veg,Main Course,"Shellfish, Dairy","A Mangalorean curry with prawns in a coconut-tamarind gravy, flavored with roasted spices. Bold, tangy, and coconut-forward.","Goan fish curry (sour, coconutty)","Name: Prawn Gassi
+Ingredients: Prawns, coconut milk, tamarind, red chili, and traditional Goan spices
+Description: A Mangalorean curry with prawns in a coconut-tamarind gravy, flavored with roasted spices. Bold, tangy, and coconut-forward.
+Diet: Non-Veg
+Allergy: Shellfish, Dairy
+Course: Main Course"
+Mutton Ullu Kabab,"Minced mutton, raw papaya, spices, egg, ginger, and garlic",Non-Veg,Appetizer,"Eggs, Gluten","Not found in search results. However, it might be similar to other mutton kabab dishes, which are typically savory, spicy, and aromatic.",Mutton Seekh Kabab (similar savory and spicy flavors),"Name: Mutton Ullu Kabab
+Ingredients: Minced mutton, raw papaya, spices, egg, ginger, and garlic
+Description: Not found in search results. However, it might be similar to other mutton kabab dishes, which are typically savory, spicy, and aromatic.
+Diet: Non-Veg
+Allergy: Eggs, Gluten
+Course: Appetizer"
+Goan Prawn Gassi,"Prawns, coconut milk, tamarind, red chili, spices, and curry leaves",Non-Veg,Main Course,"Shellfish, Dairy","Goan curry made with prawns in a coconut-based sauce, flavorful and slightly spicy.",Thai Fish Curry (similar coconut-based curry flavors),"Name: Goan Prawn Gassi
+Ingredients: Prawns, coconut milk, tamarind, red chili, spices, and curry leaves
+Description: Goan curry made with prawns in a coconut-based sauce, flavorful and slightly spicy.
+Diet: Non-Veg
+Allergy: Shellfish, Dairy
+Course: Main Course"
+Egg 65,"Eggs marinated in red chili, curry leaves, yogurt, and spices, then deep-fried",Non-Veg,Snack,"Eggs, Dairy","Indian snack made with fried eggs in a spicy sauce, crispy and savory.",Chicken 65 (similar crispy and spicy concept),"Name: Egg 65
+Ingredients: Eggs marinated in red chili, curry leaves, yogurt, and spices, then deep-fried
+Description: Indian snack made with fried eggs in a spicy sauce, crispy and savory.
+Diet: Non-Veg
+Allergy: Eggs, Dairy
+Course: Snack"
+Masala Omelette,"Eggs, onions, tomatoes, green chilies, coriander, and Indian spices",Non-Veg,Breakfast,Eggs,"Indian omelette filled with spices and vegetables, savory and slightly spicy.",Spanish Omelette (similar savory omelette concept),"Name: Masala Omelette
+Ingredients: Eggs, onions, tomatoes, green chilies, coriander, and Indian spices
+Description: Indian omelette filled with spices and vegetables, savory and slightly spicy.
+Diet: Non-Veg
+Allergy: Eggs
+Course: Breakfast"
+Chicken Shami Kabab,"Minced chicken, spices, raw papaya, ginger, garlic, egg",Non-Veg,Appetizer,"Eggs, Gluten","Indian dish made with minced chicken in a spicy patty, savory and slightly spicy.",Chicken Tikka (similar savory and spicy flavors),"Name: Chicken Shami Kabab
+Ingredients: Minced chicken, spices, raw papaya, ginger, garlic, egg
+Description: Indian dish made with minced chicken in a spicy patty, savory and slightly spicy.
+Diet: Non-Veg
+Allergy: Eggs, Gluten
+Course: Appetizer"
+Prawn Momos,"Prawn filling, dough (flour, water), ginger, garlic, green chilies",Non-Veg,Snack,"Shellfish, Gluten","Nepali/Tibetan dumplings filled with prawns, steamed or fried, savory and comforting.",Gyoza (similar dumpling concept,"Name: Prawn Momos
+Ingredients: Prawn filling, dough (flour, water), ginger, garlic, green chilies
+Description: Nepali/Tibetan dumplings filled with prawns, steamed or fried, savory and comforting.
+Diet: Non-Veg
+Allergy: Shellfish, Gluten
+Course: Snack"
+Chicken Momos,"Minced chicken, spices, dough (flour, water)",Non-Veg,Snack,"Gluten, Dairy",Steamed or fried dumplings stuffed with spiced chicken.,"Juicy, savory, mildly spicy.","Name: Chicken Momos
+Ingredients: Minced chicken, spices, dough (flour, water)
+Description: Steamed or fried dumplings stuffed with spiced chicken.
+Diet: Non-Veg
+Allergy: Gluten, Dairy
+Course: Snack"
+ Chicken Chettinad,"Chicken, Chettinad masala, tomatoes, onions, curry leaves, coconut (optional)",Non-Veg,Main Course,,Spicy South Indian chicken curry with coconut and black pepper.,"Fiery, aromatic, coconutty.","Name:  Chicken Chettinad
+Ingredients: Chicken, Chettinad masala, tomatoes, onions, curry leaves, coconut (optional)
+Description: Spicy South Indian chicken curry with coconut and black pepper.
+Diet: Non-Veg
+Allergy: nan
+Course: Main Course"
+ Chicken Shami Kabab (Variant),"Minced chicken, spices, ginger, garlic, raw papaya, a touch of mint",Non-Veg,Appetizer,"Eggs, Gluten",Minced chicken patties blended with lentils and spices.,"Crispy, savory, mildly spicy.","Name:  Chicken Shami Kabab (Variant)
+Ingredients: Minced chicken, spices, ginger, garlic, raw papaya, a touch of mint
+Description: Minced chicken patties blended with lentils and spices.
+Diet: Non-Veg
+Allergy: Eggs, Gluten
+Course: Appetizer"
+ Macher Kalia,"Fish (Hilsa or Rohu), spices, mustard, yogurt, onions",Non-Veg,Main Course,"Dairy, Fish",Bengali fish curry with mustard oil and spices.,"Pungent, spicy, rich.","Name:  Macher Kalia
+Ingredients: Fish (Hilsa or Rohu), spices, mustard, yogurt, onions
+Description: Bengali fish curry with mustard oil and spices.
+Diet: Non-Veg
+Allergy: Dairy, Fish
+Course: Main Course"
+ Chettinad Egg Curry,"Eggs, Chettinad spices, coconut, onions, tomatoes, curry leaves",Non-Veg,Main Course,Eggs,Boiled eggs in a spicy Tamil Nadu coconut and tamarind gravy.,"Fiery, tangy, aromatic.","Name:  Chettinad Egg Curry
+Ingredients: Eggs, Chettinad spices, coconut, onions, tomatoes, curry leaves
+Description: Boiled eggs in a spicy Tamil Nadu coconut and tamarind gravy.
+Diet: Non-Veg
+Allergy: Eggs
+Course: Main Course"
+ Idiyappam with Egg Curry,"Rice flour idiyappam, spiced egg curry (eggs, onions, tomatoes, spices)",Non-Veg,Main Course,"Gluten, Eggs, Dairy",String hoppers (rice noodles) served with spicy egg curry.,"Soft, savory, mildly spicy.","Name:  Idiyappam with Egg Curry
+Ingredients: Rice flour idiyappam, spiced egg curry (eggs, onions, tomatoes, spices)
+Description: String hoppers (rice noodles) served with spicy egg curry.
+Diet: Non-Veg
+Allergy: Gluten, Eggs, Dairy
+Course: Main Course"
+Raj Kebab Platter,Assorted minced meat kebabs with herbs and spices,Non-Veg,Appetizer,Gluten,"Assorted kebabs (chicken, paneer, lamb) with mint chutney.","Smoky, juicy, spicy.","Name: Raj Kebab Platter
+Ingredients: Assorted minced meat kebabs with herbs and spices
+Description: Assorted kebabs (chicken, paneer, lamb) with mint chutney.
+Diet: Non-Veg
+Allergy: Gluten
+Course: Appetizer"
+Punjabi Boti,Grilled lamb cubes marinated in tandoori spices with a squeeze of lemon,Non-Veg,Main Course,,Marinated chicken/lamb chunks grilled in tandoor.,"Juicy, spicy, charred.","Name: Punjabi Boti
+Ingredients: Grilled lamb cubes marinated in tandoori spices with a squeeze of lemon
+Description: Marinated chicken/lamb chunks grilled in tandoor.
+Diet: Non-Veg
+Allergy: nan
+Course: Main Course"
+Butter Chicken Pizza,"Naan base topped with butter chicken, mozzarella, and coriander",Non-Veg,Main Course,"Dairy, Gluten",Pizza topped with butter chicken and cheese.,"Creamy, spicy, cheesy.","Name: Butter Chicken Pizza
+Ingredients: Naan base topped with butter chicken, mozzarella, and coriander
+Description: Pizza topped with butter chicken and cheese.
+Diet: Non-Veg
+Allergy: Dairy, Gluten
+Course: Main Course"
